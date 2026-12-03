@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#2a0a10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Lora:ital,wght@1,600;1,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --wine:#2a0a10; --wine2:#1b060a; --crimson:#9b1c28; --rose:#d1364a; --blush:#fdeeed; --cream:#fff9f5; --gold:#c9964a; --gold2:#e8c58a; --sun:#f4b400;
@@ -29,7 +29,7 @@ button{background:none;border:0;cursor:pointer}
 section[id]{scroll-margin-top:calc(var(--hdr) + 8px)}
 h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05}
 h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}
-em{font-style:italic;color:var(--rose)}
+em{font-family:"Lora",Georgia,serif;font-style:italic;font-weight:600;color:var(--rose);letter-spacing:-.01em}
 .kick{display:inline-block;font-weight:700;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--crimson)}
 .lead{font-size:1.06rem;color:var(--muted);max-width:54ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1.05rem 2rem;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;background:var(--wine);color:#fff;border:2px solid var(--wine);border-radius:6px;transition:.25s}
@@ -98,6 +98,21 @@ body.menu .drawer{opacity:1;visibility:visible}
 .float s{color:var(--muted);font-size:.88rem;margin-left:.3rem}
 .dis{position:absolute;right:-.6rem;top:2rem;width:104px;height:104px;border-radius:50%;background:var(--gold);color:var(--wine);display:grid;place-items:center;text-align:center;font-family:var(--serif);font-size:2rem;line-height:1;font-weight:600;transform:rotate(8deg)}
 .dis small{display:block;font-family:var(--sans);font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:.15rem}
+
+/* compact hero + best sellers on entry */
+.hero .grid{display:flex;justify-content:space-between;align-items:flex-end;gap:1.2rem 3rem;flex-wrap:wrap;padding:clamp(1.8rem,3.4vw,2.8rem) 0 1.6rem}
+.hero h1{font-size:clamp(2.3rem,4.6vw,3.8rem);margin:.6rem 0 0;max-width:15ch}
+.hero .side{max-width:480px}
+.hero .lead{margin:0 0 .7rem;font-size:1rem}
+.hero .rate{font-size:.82rem;font-weight:700;letter-spacing:.04em;color:var(--gold2);margin-bottom:1rem}
+.hero .acts .btn{padding:.85rem 1.5rem}
+.best{background:var(--wine);padding:.4rem 0 clamp(3rem,6vw,4.6rem)}
+.best .bh{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:1.2rem}
+.best h2{color:#fff;font-size:clamp(1.6rem,3vw,2.2rem)}
+.best h2 em{color:var(--gold2)}
+.best .bh a{color:var(--gold2);font-weight:700;font-size:.88rem;white-space:nowrap}
+.best .bh a:hover{color:#fff}
+.best .prod{border-color:transparent}
 
 .sec{padding:clamp(4.2rem,8vw,7rem) 0}
 .head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:1.2rem;margin-bottom:2.2rem}
@@ -281,6 +296,14 @@ footer .bot a{color:var(--gold2);text-decoration:underline;text-underline-offset
   .logo svg{width:28px;height:28px}
   header .logo small{display:none}
   header .in{gap:.5rem}
+  .hero .grid{padding:1.2rem 0 1rem;gap:.7rem}
+  .hero .kick{font-size:.66rem}
+  .hero h1{font-size:2rem;margin:.4rem 0 0;max-width:none}
+  .hero .lead,.hero .rate{display:none}
+  .hero .acts{flex-wrap:nowrap;gap:.5rem}
+  .hero .acts .btn{flex:1;padding:.75rem .4rem;font-size:.66rem;letter-spacing:.02em;white-space:nowrap}
+  .best .bh{margin-bottom:.8rem}
+  .best h2{font-size:1.5rem}
   .float{left:-.4rem;bottom:1.4rem;padding:.7rem .85rem}
   .float img{width:46px;height:46px}
   .float b{font-size:1.2rem}
@@ -319,19 +342,19 @@ footer .bot a{color:var(--gold2);text-decoration:underline;text-underline-offset
     <div>
       <span class="kick" data-t="hKick"></span>
       <h1 data-t="hH1"></h1>
+    </div>
+    <div class="side">
       <p class="lead" data-t="hLead"></p>
+      <p class="rate" data-t="hRate"></p>
       <div class="acts"><a class="btn gd" href="#shop" data-t="hCta"></a><a class="btn ghost" href="tel:+18336277356" data-t="hCall"></a></div>
-      <div class="stats">
-        <div class="stat"><b>4.7★</b><span data-t="s1"></span></div>
-        <div class="stat"><b>4</b><span data-t="s2"></span></div>
-        <div class="stat"><b data-t="s3b"></b><span data-t="s3"></span></div>
-      </div>
     </div>
-    <div class="shot rv">
-      <figure><img src="img/100-roses-bouquet.jpg" alt="100 roses bouquet" fetchpriority="high"></figure>
-      <div class="dis"><span>−41%<small data-t="dOff"></small></span></div>
-      <div class="float"><img src="img/50-roses-bouquet.jpg" alt=""><div><small>#1 <span data-t="best"></span></small><b>$83<s>$140</s></b></div></div>
-    </div>
+  </div>
+</section>
+
+<section class="best" id="best">
+  <div class="wrap">
+    <div class="bh"><h2 data-t="bH"></h2><a href="#shop" data-go="all" data-t="bAll"></a></div>
+    <div class="grid4" id="bgrid"></div>
   </div>
 </section>
 
@@ -496,7 +519,7 @@ footer .bot a{color:var(--gold2);text-decoration:underline;text-underline-offset
   ];
   var T={
     en:{topMsg:'Order before',topB:'7 PM for same-day delivery',nShop:'Shop',nBuch:'Buchón',nEv:'Events',nShops:'Our shops',nFaq:'FAQ',
-      hKick:'Houston · Dallas · Memphis',hH1:'Roses by the dozen. <em>Love by the hundred.</em>',hLead:'Hand-arranged in four flower shops and delivered today. Choose your size, pick your colour and we take it from there.',hCta:'Shop flowers',hCall:'Call (833) 627-7356',
+      hKick:'Houston · Dallas · Memphis',hH1:'Roses by the dozen. <em>Love by the hundred.</em>',hLead:'Hand-arranged in four flower shops and delivered today. Choose your size, pick your colour and we take it from there.',hCta:'Shop flowers',hCall:'Call (833) 627-7356',hRate:'4.7★ · 507+ Google reviews · 4 shops · open daily 9 AM–10 PM',bH:'Our <em>best sellers</em>',bAll:'See all arrangements →',
       s1:'507+ Google reviews',s2:'flower shops',s3b:'Daily',s3:'open 9 AM–10 PM',dOff:'off',best:'Best seller',
       szK:'Pick your size',szH:'How many <em>roses?</em>',szL:'From a sweet two dozen to a giant buchón. Tap a size to see the arrangements.',
       from:'from',roses24:'24 Roses',roses24s:'Two dozen, hand-arranged',roses50:'50 Roses',roses50s:'Our most-gifted size',roses100:'100 Roses',roses100s:'For moments that need no words',buchon:'Buchón',buchons:'Giant bouquets, 200 to 400 roses',
@@ -514,7 +537,7 @@ footer .bot a{color:var(--gold2);text-decoration:underline;text-underline-offset
       fHrs:'Open daily 9 AM–10 PM',mCall:'Call now',mCart:'View cart',
       kTitle:'Your cart',kDate:'Delivery date',kBlock:'Time block',kSub:'Subtotal',kNote:'Delivery starts at $20 and tax is added at checkout. Sample cart, no payment is taken.',kChk:'Checkout',kOkH:'Thank you!',kOkP:'This is a sample checkout, so no order was placed. On the real site you would add the recipient and pay by card, PayPal, Zelle, Cash App or Venmo.',kKeep:'Keep browsing',kEmpty:'Your cart is empty.',kRm:'Remove',kCol:'Colour',open:'Open now',closed:'Closed now'},
     es:{topMsg:'Ordena antes de las',topB:'7 PM para entrega el mismo día',nShop:'Tienda',nBuch:'Buchón',nEv:'Eventos',nShops:'Sucursales',nFaq:'Preguntas',
-      hKick:'Houston · Dallas · Memphis',hH1:'Rosas por docenas. <em>Amor por cientos.</em>',hLead:'Arreglados a mano en cuatro florerías y entregados hoy. Elige el tamaño, el color y nosotros hacemos el resto.',hCta:'Ver flores',hCall:'Llama al (833) 627-7356',
+      hKick:'Houston · Dallas · Memphis',hH1:'Rosas por docenas. <em>Amor por cientos.</em>',hLead:'Arreglados a mano en cuatro florerías y entregados hoy. Elige el tamaño, el color y nosotros hacemos el resto.',hCta:'Ver flores',hCall:'Llama al (833) 627-7356',hRate:'4.7★ · +507 reseñas en Google · 4 tiendas · abierto diario 9 AM–10 PM',bH:'Los <em>más vendidos</em>',bAll:'Ver todos los arreglos →',
       s1:'+507 reseñas en Google',s2:'florerías',s3b:'Diario',s3:'abierto 9 AM–10 PM',dOff:'menos',best:'Más vendido',
       szK:'Elige tu tamaño',szH:'¿Cuántas <em>rosas?</em>',szL:'Desde dos docenas hasta un buchón gigante. Toca un tamaño para ver los ramos.',
       from:'desde',roses24:'24 rosas',roses24s:'Dos docenas, hechas a mano',roses50:'50 rosas',roses50s:'Nuestro tamaño más regalado',roses100:'100 rosas',roses100s:'Para momentos sin palabras',buchon:'Buchón',buchons:'Ramos gigantes, de 200 a 400 rosas',
@@ -582,13 +605,15 @@ footer .bot a{color:var(--gold2);text-decoration:underline;text-underline-offset
     if(sort==='d')l=l.slice().sort(function(a,b){return b.p-a.p});
     return l;
   }
+  function card(p){
+    var off=p.w?Math.round((1-p.p/p.w)*100):0;
+    return '<article class="prod"><div class="ph"><img src="img/'+p.i+'.jpg" alt="'+pname(p)+'" loading="lazy" width="760" height="760">'+(off?'<span class="off">−'+off+'%</span>':'')+(p.t?'<span class="tag">'+t(p.t)+'</span>':'')+'</div><div class="bd"><h3>'+pname(p)+'</h3><div class="pr"><b>$'+p.p+'</b>'+(p.w?'<s>$'+p.w+'</s>':'')+'</div><button class="add" data-add="'+p.i+'">'+t('add')+'</button></div></article>';
+  }
   function draw(){
     var l=list();
-    $('#grid').innerHTML=l.map(function(p){
-      var off=p.w?Math.round((1-p.p/p.w)*100):0;
-      return '<article class="prod"><div class="ph"><img src="img/'+p.i+'.jpg" alt="'+pname(p)+'" loading="lazy" width="760" height="760">'+(off?'<span class="off">−'+off+'%</span>':'')+(p.t?'<span class="tag">'+t(p.t)+'</span>':'')+'</div><div class="bd"><h3>'+pname(p)+'</h3><div class="pr"><b>$'+p.p+'</b>'+(p.w?'<s>$'+p.w+'</s>':'')+'</div><button class="add" data-add="'+p.i+'">'+t('add')+'</button></div></article>';
-    }).join('');
+    $('#grid').innerHTML=l.map(card).join('');
     $('#count').textContent=l.length+(l.length===1?t('item'):t('items'));
+    $('#bgrid').innerHTML=P.slice(0,8).map(function(p,i){return card(p).replace('loading="lazy"',i<4?'fetchpriority="high"':'loading="lazy"')}).join('');
   }
   function setFilter(f){filter=f;$$('.chip').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.f===f)});draw()}
   function render(){
