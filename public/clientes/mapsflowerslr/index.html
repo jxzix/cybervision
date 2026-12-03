@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maps Flowers | Roses, Sunflowers & Buchones in Houston, Dallas & Memphis</title>
+<meta name="description" content="Fresh roses, sunflowers and giant buchon bouquets with same-day delivery from four flower shops in Houston, Dallas and Memphis. Order before 7 PM.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a0a10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#2a0a10; --wine2:#1b060a; --crimson:#9b1c28; --rose:#d1364a; --blush:#fdeeed; --cream:#fff9f5; --gold:#c9964a; --gold2:#e8c58a; --sun:#f4b400;
+  --ink:#241214; --muted:#7d6468; --line:#efd9d6; --white:#fff;
+  --serif:"Bodoni Moda",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,sans-serif;
+  --wrap:1260px; --hdr:76px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;font-size:1rem;line-height:1.65;color:var(--ink);background:var(--cream);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(var(--wrap),100% - 3rem);margin-inline:auto}
+section[id]{scroll-margin-top:calc(var(--hdr) + 8px)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+em{font-style:italic;color:var(--rose)}
+.kick{display:inline-block;font-weight:700;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--crimson)}
+.lead{font-size:1.06rem;color:var(--muted);max-width:54ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1.05rem 2rem;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;background:var(--wine);color:#fff;border:2px solid var(--wine);border-radius:6px;transition:.25s}
+.btn:hover{background:var(--crimson);border-color:var(--crimson)}
+.btn.cr{background:var(--crimson);border-color:var(--crimson)}
+.btn.cr:hover{background:var(--wine);border-color:var(--wine)}
+.btn.line{background:transparent;color:var(--wine)}
+.btn.line:hover{background:var(--wine);color:#fff}
+.btn.gd{background:var(--gold);border-color:var(--gold);color:var(--wine)}
+.btn.gd:hover{background:#fff;border-color:#fff}
+.btn.ghost{background:transparent;border-color:#ffffff66;color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--wine)}
+
+.top{background:var(--wine2);color:#e9cfd2;font-size:.82rem}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0}
+.top b{color:var(--gold2);font-weight:700}
+.top .st{display:inline-block;margin-left:.7rem;padding:.08rem .6rem;border-radius:999px;background:#ffffff1f;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.top .st.o{background:var(--gold);color:var(--wine)}
+.lang{display:flex;gap:.2rem;border:1px solid #ffffff33;border-radius:999px;padding:2px}
+.lang button{padding:.18rem .75rem;border-radius:999px;font-size:.74rem;font-weight:700;letter-spacing:.08em;color:#e9cfd2}
+.lang button[aria-pressed=true]{background:#fff;color:var(--wine)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,249,245,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .in{height:var(--hdr);display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.logo{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+.logo svg{width:34px;height:34px;color:var(--crimson);flex:none}
+.logo b{display:block;font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1;color:var(--wine)}
+.logo small{display:block;font-size:.56rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:.22rem}
+nav.main{display:flex;gap:1.8rem;font-size:.86rem;font-weight:600}
+nav.main a{position:relative;padding:.3rem 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--crimson);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav.main a:hover::after{transform:scaleX(1)}
+.tools{display:flex;align-items:center;gap:.4rem}
+.tel{font-weight:800;font-size:.95rem;margin-right:.6rem;white-space:nowrap}
+.cartbtn{position:relative;width:46px;height:46px;display:grid;place-items:center}
+.cartbtn svg{width:25px;height:25px}
+.cartbtn b{position:absolute;top:2px;right:0;min-width:20px;height:20px;border-radius:999px;background:var(--crimson);color:#fff;font-size:.72rem;font-weight:700;display:grid;place-items:center;padding:0 5px;transform:scale(0);transition:transform .3s}
+.cartbtn b.on{transform:scale(1)}
+.burger{display:none;width:46px;height:46px;position:relative}
+.burger i{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:22px}.burger i:nth-child(3){top:27px}
+body.menu .burger i:nth-child(1){top:22px;transform:rotate(45deg)}
+body.menu .burger i:nth-child(2){opacity:0}
+body.menu .burger i:nth-child(3){top:22px;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:calc(var(--hdr) + 38px) 0 0 0;z-index:40;background:var(--cream);padding:1.5rem;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:.3s}
+body.menu .drawer{opacity:1;visibility:visible}
+.drawer a{font-family:var(--serif);font-size:2.1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
+
+/* hero */
+.hero{background:radial-gradient(1200px 600px at 85% 20%,#6a1320 0%,transparent 60%),var(--wine);color:#fff;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;padding:clamp(2.6rem,5vw,4.5rem) 0}
+.hero .kick{color:var(--gold2)}
+.hero h1{font-size:clamp(3rem,6.6vw,5.8rem);margin:1.1rem 0 1.3rem}
+.hero h1 em{color:var(--gold2)}
+.hero .lead{color:#dcc0c4;margin-bottom:2rem}
+.hero .acts{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero .stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid #ffffff26}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1;color:var(--gold2)}
+.stat span{font-size:.82rem;color:#d3b5ba}
+.shot{position:relative;max-width:540px;margin-left:auto;width:100%}
+.shot figure{aspect-ratio:4/5;border-radius:260px 260px 18px 18px;overflow:hidden;border:6px solid #ffffff1c;background:#3c1017}
+.shot img{width:100%;height:100%;object-fit:cover}
+.float{position:absolute;left:-1.6rem;bottom:2.2rem;background:#fff;color:var(--ink);border-radius:14px;padding:1rem 1.2rem;box-shadow:0 20px 50px -18px rgba(0,0,0,.6);display:flex;gap:.9rem;align-items:center}
+.float img{width:58px;height:58px;border-radius:10px;object-fit:cover}
+.float small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson)}
+.float b{font-family:var(--serif);font-weight:600;font-size:1.5rem;line-height:1.1}
+.float s{color:var(--muted);font-size:.88rem;margin-left:.3rem}
+.dis{position:absolute;right:-.6rem;top:2rem;width:104px;height:104px;border-radius:50%;background:var(--gold);color:var(--wine);display:grid;place-items:center;text-align:center;font-family:var(--serif);font-size:2rem;line-height:1;font-weight:600;transform:rotate(8deg)}
+.dis small{display:block;font-family:var(--sans);font-size:.6rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:.15rem}
+
+.sec{padding:clamp(4.2rem,8vw,7rem) 0}
+.head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:1.2rem;margin-bottom:2.2rem}
+.head h2{margin-top:.8rem}
+
+/* sizes */
+.sizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.size{position:relative;text-align:left;border-radius:16px;overflow:hidden;background:var(--wine);color:#fff;aspect-ratio:4/5;display:block}
+.size img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1);opacity:.92}
+.size:hover img{transform:scale(1.06)}
+.size .tx{position:absolute;left:0;right:0;bottom:0;padding:3rem 1.3rem 1.3rem;background:linear-gradient(transparent,rgba(27,6,10,.92))}
+.size b{display:block;font-family:var(--serif);font-weight:400;font-size:2.3rem;line-height:1}
+.size span{display:block;font-size:.85rem;color:#e5c9cd;margin-top:.25rem}
+.size i{display:block;font-style:normal;font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-top:.7rem}
+
+/* shop */
+.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.6rem;padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{padding:.5rem 1.1rem;border-radius:999px;border:1.5px solid var(--line);font-size:.82rem;font-weight:600;background:#fff;transition:.2s}
+.chip:hover{border-color:var(--crimson);color:var(--crimson)}
+.chip[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:#fff}
+.sort{display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;color:var(--muted)}
+.sort select{padding:.5rem 2rem .5rem .9rem;border:1.5px solid var(--line);border-radius:999px;background:#fff;font-size:.86rem;color:var(--ink)}
+.count{font-size:.86rem;color:var(--muted);margin-bottom:1.4rem}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.1rem 1.2rem}
+.prod{min-width:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s}
+.prod:hover{box-shadow:0 22px 44px -26px rgba(42,10,16,.5);transform:translateY(-3px)}
+.prod .ph{position:relative;aspect-ratio:1;background:#f6e4e1;overflow:hidden}
+.prod .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.prod:hover .ph img{transform:scale(1.05)}
+.prod .off{position:absolute;top:.7rem;right:.7rem;background:var(--crimson);color:#fff;font-size:.74rem;font-weight:800;padding:.22rem .6rem;border-radius:999px}
+.prod .tag{position:absolute;top:.7rem;left:.7rem;background:#fff;color:var(--crimson);font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .65rem;border-radius:999px}
+.prod .bd{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.prod h3{font-family:var(--sans);font-weight:700;font-size:1rem;line-height:1.3}
+.prod .pr{margin-top:auto;display:flex;align-items:baseline;gap:.55rem}
+.prod .pr b{font-family:var(--serif);font-weight:600;font-size:1.65rem;color:var(--crimson);line-height:1}
+.prod .pr s{color:var(--muted);font-size:.9rem}
+.prod .add{width:100%;padding:.8rem;border-radius:8px;background:var(--wine);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:.25s}
+.prod .add:hover{background:var(--crimson)}
+
+/* delivery */
+.del{background:var(--crimson);color:#fff}
+.del .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5.5rem);align-items:center}
+.del .kick{color:var(--gold2)}
+.del h2{margin:.8rem 0 1.2rem}
+.del em{color:var(--gold2)}
+.del p.p{color:#f6d6da;margin-bottom:1rem;max-width:50ch}
+.blocks{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.6rem 0}
+.blocks span{padding:.9rem 1rem;border:1.5px solid #ffffff44;border-radius:12px;font-weight:700;text-align:center}
+.facts{display:grid;gap:.8rem}
+.fact{display:flex;gap:1rem;padding:1.2rem 1.3rem;background:#ffffff14;border:1px solid #ffffff2b;border-radius:16px}
+.fact svg{flex:none;width:28px;height:28px;color:var(--gold2)}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.1}
+.fact span{color:#f3cfd3;font-size:.92rem;line-height:1.45}
+
+/* events */
+.ev{background:var(--blush)}
+.ev .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.ev h2{margin:.8rem 0 1.1rem}
+.cols{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.4rem}
+.cols span{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .8rem .35rem .45rem;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:.8rem;font-weight:600}
+.cols i{width:16px;height:16px;border-radius:50%;border:1px solid #0002}
+.calc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);box-shadow:0 26px 60px -34px rgba(42,10,16,.45)}
+.calc h3{font-size:1.9rem;margin-bottom:1.2rem}
+.calc label{display:flex;justify-content:space-between;align-items:baseline;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
+.calc label b{font-family:var(--serif);font-weight:600;font-size:1.8rem;color:var(--ink);letter-spacing:0}
+.calc input[type=range]{width:100%;accent-color:var(--crimson);margin:.2rem 0 1.4rem}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1.4rem}
+.tg button{padding:.85rem;border:1.5px solid var(--line);border-radius:12px;font-weight:700;font-size:.88rem;text-align:left;line-height:1.3}
+.tg button small{display:block;font-weight:500;color:var(--muted)}
+.tg button[aria-pressed=true]{border-color:var(--crimson);background:#fff3f3}
+.est{display:flex;justify-content:space-between;align-items:baseline;padding:1.1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:.6rem}
+.est span{font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.est b{font-family:var(--serif);font-weight:600;font-size:2.6rem;color:var(--crimson);line-height:1}
+.note{font-size:.84rem;color:var(--muted);min-height:2.6em;margin-bottom:1rem}
+.calc form .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.calc input:not([type=range]){display:block;width:100%;padding:.8rem .9rem;border:1.5px solid var(--line);border-radius:10px;background:var(--cream);font-size:1rem;margin-bottom:.8rem}
+.calc input:not([type=range]):focus{outline:none;border-color:var(--crimson);background:#fff}
+.calc .btn{width:100%}
+.ok{display:none;text-align:center;padding:1.2rem .5rem}
+.ok h3{margin-bottom:.4rem}
+.ok p{color:var(--muted)}
+.calc.sent form{display:none}
+.calc.sent .ok{display:block}
+
+/* shops */
+.shops .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.6rem,4vw,3rem);align-items:start}
+.sl{display:grid;gap:.7rem}
+.sl button{display:block;width:100%;text-align:left;padding:1.2rem 1.4rem;background:#fff;border:1.5px solid var(--line);border-radius:16px;transition:.25s}
+.sl button:hover{border-color:var(--crimson)}
+.sl button[aria-pressed=true]{border-color:var(--crimson);box-shadow:0 14px 34px -20px rgba(155,28,40,.6);background:#fff7f6}
+.sl b{display:block;font-family:var(--serif);font-weight:600;font-size:1.5rem;line-height:1.1}
+.sl span{display:block;color:var(--muted);font-size:.92rem;margin-top:.25rem}
+.sl small{display:block;margin-top:.5rem;font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson)}
+.mapbox{border-radius:20px;overflow:hidden;border:1.5px solid var(--line);aspect-ratio:4/3.2;background:#f0dcd8}
+.mapbox iframe{width:100%;height:100%;border:0}
+.mapnav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;margin-top:1rem;align-items:center}
+.mapnav p{font-size:.92rem;color:var(--muted)}
+
+/* reviews */
+.rev{background:var(--wine);color:#fff}
+.rev .kick{color:var(--gold2)}
+.rev h2 em{color:var(--gold2)}
+.rating{display:flex;align-items:center;gap:1rem}
+.rating b{font-family:var(--serif);font-weight:400;font-size:3.4rem;line-height:1;color:var(--gold2)}
+.rating span{font-size:.88rem;color:#d3b5ba}
+.stars{color:var(--sun);letter-spacing:.12em}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.revs article{background:#ffffff0f;border:1px solid #ffffff22;border-radius:18px;padding:1.7rem 1.6rem}
+.revs p{font-size:.98rem;line-height:1.6;margin:.7rem 0 1.1rem;color:#f0dadd}
+.revs b{font-weight:700}
+.revs small{display:block;color:#bf9ea3;font-size:.78rem}
+
+/* faq */
+.fq .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.fq h2{margin:.8rem 0 1.1rem}
+details{border-bottom:1px solid var(--line);padding:1.1rem 0}
+details summary{list-style:none;cursor:pointer;font-family:var(--serif);font-size:1.3rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-family:var(--sans);font-size:1.6rem;color:var(--crimson);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:.6rem;max-width:58ch}
+
+footer{background:var(--wine2);color:#b79da1;padding:3.2rem 0 2rem}
+footer .ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2rem;padding-bottom:2rem;border-bottom:1px solid #ffffff1f}
+footer .logo b{color:#fff}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem 1.8rem;font-size:.9rem;align-self:center}
+footer ul a:hover{color:#fff}
+footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem 2rem;padding-top:1.5rem;font-size:.84rem}
+footer .bot a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px}
+
+.scrim{position:fixed;inset:0;z-index:90;background:rgba(27,6,10,.62);opacity:0;visibility:hidden;transition:.3s}
+.scrim.on{opacity:1;visibility:visible}
+.panel{position:fixed;top:0;right:0;bottom:0;z-index:95;width:min(460px,100%);background:var(--cream);transform:translateX(102%);transition:transform .4s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
+.panel.on{transform:none}
+.panel .ph2{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 1.5rem;border-bottom:1px solid var(--line)}
+.panel .ph2 h3{font-size:2rem}
+.panel .ph2 button{font-size:2.1rem;line-height:1}
+.panel .items{flex:1;overflow:auto;padding:.5rem 1.5rem}
+.empty{text-align:center;color:var(--muted);padding:3rem 1rem}
+.li{display:grid;grid-template-columns:72px 1fr auto;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);align-items:start}
+.li img{width:72px;height:72px;object-fit:cover;border-radius:12px;background:#f6e4e1}
+.li b{font-weight:700;font-size:.95rem;line-height:1.25;display:block}
+.li small{color:var(--muted)}
+.li select{display:block;margin-top:.4rem;padding:.3rem .6rem;border:1.5px solid var(--line);border-radius:8px;background:#fff;font-size:.82rem;max-width:100%}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;margin-top:.5rem;background:#fff}
+.qty button{width:30px;height:30px;font-size:1.1rem}
+.qty span{min-width:26px;text-align:center;font-size:.9rem;font-weight:700}
+.li .rm{font-size:.74rem;color:var(--muted);text-decoration:underline;display:block;margin-top:.3rem;text-align:right}
+.panel .ft2{padding:1.2rem 1.5rem;border-top:1px solid var(--line);background:#fff}
+.panel .ft2 label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
+.panel .ft2 input,.panel .ft2 select{display:block;width:100%;margin-top:.3rem;padding:.65rem .8rem;border:1.5px solid var(--line);border-radius:10px;background:var(--cream);font-size:.95rem;text-transform:none;letter-spacing:0;font-weight:500;color:var(--ink)}
+.panel .tot{display:flex;justify-content:space-between;font-family:var(--serif);font-size:1.7rem;margin-bottom:.3rem}
+.panel .ft2 p{font-size:.8rem;color:var(--muted);margin-bottom:1rem;line-height:1.45}
+.panel .ft2 .btn{width:100%}
+.panel .done{display:none;text-align:center;padding:3rem 1.5rem}
+.panel.fin .items,.panel.fin .ft2{display:none}
+.panel.fin .done{display:block}
+.done h3{font-size:2.2rem;margin-bottom:.6rem}
+.done p{color:var(--muted);margin-bottom:1.4rem}
+
+.mbar{display:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.prod:hover,.prod:hover .ph img,.size:hover img{transform:none}}
+
+@media (max-width:1060px){
+  nav.main,.tel{display:none}
+  .burger{display:block}
+  .hero .grid,.del .grid,.ev .grid,.shops .grid,.fq .grid{grid-template-columns:1fr}
+  .shot{margin-inline:auto;max-width:480px}
+  .sizes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid4{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem .9rem}
+  .revs{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{padding-bottom:66px}
+  :root{--hdr:66px}
+  .top .wrap{flex-direction:column;gap:.35rem;text-align:center}
+  .logo b{font-size:1.3rem}
+  .logo svg{width:28px;height:28px}
+  header .logo small{display:none}
+  header .in{gap:.5rem}
+  .float{left:-.4rem;bottom:1.4rem;padding:.7rem .85rem}
+  .float img{width:46px;height:46px}
+  .float b{font-size:1.2rem}
+  .dis{width:82px;height:82px;font-size:1.5rem;right:-.2rem}
+  .hero .stats{gap:1.2rem}
+  .blocks,.calc form .row{grid-template-columns:1fr}
+  .prod .bd{padding:.8rem .8rem 1rem}
+  .prod h3{font-size:.9rem}
+  .prod .pr b{font-size:1.4rem}
+  .prod .add{font-size:.68rem;letter-spacing:.08em}
+  .prod .tag{top:.5rem;left:.5rem;font-size:.54rem;letter-spacing:.03em;padding:.2rem .45rem}
+  .prod .off{top:.5rem;right:.5rem;font-size:.64rem;padding:.2rem .45rem}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--wine2);padding:.6rem;gap:.6rem}
+  .mbar a,.mbar button{display:flex;align-items:center;justify-content:center;padding:.8rem;border-radius:8px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;border:1.5px solid #ffffff44}
+  .mbar a:first-child{background:var(--crimson);border-color:var(--crimson)}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span><span data-t="topMsg"></span> <b data-t="topB"></b><span class="st" id="st" hidden></span></span><div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="es" aria-pressed="false">ES</button></div></div></div>
+
+<header id="top">
+  <div class="wrap in">
+    <a class="logo" href="#top" aria-label="Maps Flowers, home"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="20" cy="15" r="3.200"/><path d="M20 11.800c-3-5-9-3-8 2s7 7 8 8M20 11.800c3-5 9-3 8 2s-7 7-8 8M13 18c-4 2-4 8 1 9s6-3 6-6M27 18c4 2 4 8-1 9s-6-3-6-6"/><path d="M20 24v14M20 32c-4-1-6-3-6-6M20 30c4-1 6-3 6-6" stroke-linecap="round"/></svg><span><b>Maps Flowers</b><small>Houston · Dallas · Memphis</small></span></a>
+    <nav class="main" aria-label="Main"><a href="#shop" data-t="nShop"></a><a href="#shop" data-go="buch" data-t="nBuch"></a><a href="#events" data-t="nEv"></a><a href="#shops" data-t="nShops"></a><a href="#faq" data-t="nFaq"></a></nav>
+    <div class="tools"><a class="tel" href="tel:+18336277356">(833) 627-7356</a>
+      <button class="cartbtn" id="cartbtn" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 8h14l-1.200 11.200a1 1 0 0 1-1 .8H7.200a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6.500a3 3 0 0 1 6 0V8"/></svg><b id="cnt">0</b></button>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></div>
+  </div>
+</header>
+<div class="drawer"><a href="#shop" data-t="nShop"></a><a href="#shop" data-go="buch" data-t="nBuch"></a><a href="#events" data-t="nEv"></a><a href="#shops" data-t="nShops"></a><a href="#faq" data-t="nFaq"></a></div>
+
+<main>
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="kick" data-t="hKick"></span>
+      <h1 data-t="hH1"></h1>
+      <p class="lead" data-t="hLead"></p>
+      <div class="acts"><a class="btn gd" href="#shop" data-t="hCta"></a><a class="btn ghost" href="tel:+18336277356" data-t="hCall"></a></div>
+      <div class="stats">
+        <div class="stat"><b>4.7★</b><span data-t="s1"></span></div>
+        <div class="stat"><b>4</b><span data-t="s2"></span></div>
+        <div class="stat"><b data-t="s3b"></b><span data-t="s3"></span></div>
+      </div>
+    </div>
+    <div class="shot rv">
+      <figure><img src="img/100-roses-bouquet.jpg" alt="100 roses bouquet" fetchpriority="high"></figure>
+      <div class="dis"><span>−41%<small data-t="dOff"></small></span></div>
+      <div class="float"><img src="img/50-roses-bouquet.jpg" alt=""><div><small>#1 <span data-t="best"></span></small><b>$83<s>$140</s></b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sizes">
+  <div class="wrap">
+    <div class="head rv"><div><span class="kick" data-t="szK"></span><h2 data-t="szH"></h2></div><p class="lead" data-t="szL"></p></div>
+    <div class="sizes rv" id="sizes-grid"></div>
+  </div>
+</section>
+
+<section class="sec" id="shop" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="kick" data-t="shK"></span><h2 data-t="shH"></h2></div><p class="lead" data-t="shL"></p></div>
+    <div class="bar">
+      <div class="chips" role="group" aria-label="Filter" id="chips"></div>
+      <label class="sort"><span data-t="sort"></span> <select id="sort"></select></label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid4" id="grid"></div>
+  </div>
+</section>
+
+<section class="sec del" id="delivery">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="kick" data-t="dK"></span>
+      <h2 data-t="dH"></h2>
+      <p class="p" data-t="dP1"></p>
+      <div class="blocks"><span>10 AM – 1 PM</span><span>1 PM – 4 PM</span><span>4 PM – 7 PM</span><span>7 PM – 9 PM</span></div>
+      <a class="btn gd" href="#shop" data-t="hCta"></a>
+    </div>
+    <div class="facts rv">
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h12v9H3zM15 10h3.500L21 13v3h-6"/><circle cx="7" cy="17.500" r="1.600"/><circle cx="17" cy="17.500" r="1.600"/></svg><p><b data-t="f1b"></b><span data-t="f1s"></span></p></div>
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9l8-5 8 5v10H4z"/><path d="M9 19v-6h6v6"/></svg><p><b data-t="f2b"></b><span data-t="f2s"></span></p></div>
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.500" r="3.200"/><path d="M8 6l1.500-2h5L16 6"/></svg><p><b data-t="f3b"></b><span data-t="f3s"></span></p></div>
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><p><b data-t="f4b"></b><span data-t="f4s"></span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec ev" id="events">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="kick" data-t="eK"></span>
+      <h2 data-t="eH"></h2>
+      <p class="lead" data-t="eL"></p>
+      <div class="cols" id="cols"></div>
+    </div>
+    <div class="calc rv" id="calc">
+      <h3 data-t="cH"></h3>
+      <label><span data-t="cTables"></span><b id="tb">20</b></label>
+      <input type="range" id="rng" min="1" max="60" value="20" aria-label="Tables">
+      <div class="tg"><button id="v0" aria-pressed="true"><span data-t="cNo"></span><small>$29.50 <span data-t="cTb"></span></small></button><button id="v1" aria-pressed="false"><span data-t="cVase"></span><small>$49.50 <span data-t="cTb"></span></small></button></div>
+      <div class="est"><span data-t="cEst"></span><b id="est">$590</b></div>
+      <p class="note" id="note"></p>
+      <form id="f" novalidate>
+        <div class="row"><input name="n" placeholder="" data-ph="cName" required autocomplete="name"><input name="p" type="tel" placeholder="" data-ph="cPhone" required autocomplete="tel"></div>
+        <input type="date" aria-label="Event date">
+        <button class="btn cr" type="submit" data-t="cBtn"></button>
+      </form>
+      <div class="ok"><h3 data-t="cOkH"></h3><p data-t="cOkP"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec shops" id="shops">
+  <div class="wrap">
+    <div class="head rv"><div><span class="kick" data-t="lK"></span><h2 data-t="lH"></h2></div><p class="lead" data-t="lL"></p></div>
+    <div class="grid">
+      <div class="sl rv" id="sl"></div>
+      <div class="rv"><div class="mapbox"><iframe id="map" title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        <div class="mapnav"><p id="mp"></p><a class="btn line" id="dir" target="_blank" rel="noopener" data-t="lDir"></a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec rev" id="reviews">
+  <div class="wrap">
+    <div class="head rv"><div><span class="kick" data-t="rK"></span><h2 data-t="rH"></h2></div>
+      <div class="rating"><b>4.7</b><div><div class="stars" aria-label="4.7 stars">★★★★★</div><span data-t="rS"></span></div></div></div>
+    <div class="revs rv">
+      <article><div class="stars" aria-hidden="true">★★★★★</div><p>“Great service and beautiful flowers! Same day service!!”</p><b>Sonia Alonso</b><small>Google</small></article>
+      <article><div class="stars" aria-hidden="true">★★★★★</div><p>“Wonderful service! I was treated with the utmost respect, and they answered all the questions I had about their flowers on offer.”</p><b>Alejandro Tellez</b><small>Google</small></article>
+      <article><div class="stars" aria-hidden="true">★★★★★</div><p>“I really loved my flowers, they are so beautiful, I highly recommend Maps flowers.”</p><b>Fernanda Coello</b><small>Google · North Houston</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec fq" id="faq">
+  <div class="wrap grid">
+    <div class="rv"><span class="kick" data-t="qK"></span><h2 data-t="qH"></h2><p class="lead" data-t="qL"></p>
+      <p style="margin-top:1.6rem"><a class="btn cr" href="tel:+18336277356" data-t="hCall"></a></p></div>
+    <div class="rv" id="faqs"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft"><a class="logo" href="#top" aria-label="Maps Flowers, home"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="20" cy="15" r="3.200"/><path d="M20 11.800c-3-5-9-3-8 2s7 7 8 8M20 11.800c3-5 9-3 8 2s-7 7-8 8M13 18c-4 2-4 8 1 9s6-3 6-6M27 18c4 2 4 8-1 9s-6-3-6-6"/><path d="M20 24v14M20 32c-4-1-6-3-6-6M20 30c4-1 6-3 6-6" stroke-linecap="round"/></svg><span><b>Maps Flowers</b><small>Houston · Dallas · Memphis</small></span></a>
+      <ul><li><a href="#shop" data-t="nShop"></a></li><li><a href="#events" data-t="nEv"></a></li><li><a href="#shops" data-t="nShops"></a></li><li><a href="#faq" data-t="nFaq"></a></li></ul></div>
+    <div class="bot"><span>(833) 627-7356 · <span data-t="fHrs"></span></span><span>Sample version designed by <a href="https://cybervision.com.mx" target="_blank" rel="noopener">CyberVision</a></span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a href="tel:+18336277356" data-t="mCall"></a><button id="mcart"></button></div>
+<div class="scrim" id="scrim"></div>
+<aside class="panel" id="panel" aria-label="Cart">
+  <div class="ph2"><h3 data-t="kTitle"></h3><button id="cx" aria-label="Close">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="ft2">
+    <label><span data-t="kDate"></span><input type="date" id="dd"></label>
+    <label><span data-t="kBlock"></span><select id="bl"><option>10 AM – 1 PM</option><option>1 PM – 4 PM</option><option>4 PM – 7 PM</option><option>7 PM – 9 PM</option></select></label>
+    <div class="tot"><span data-t="kSub"></span><b id="sub">$0.00</b></div>
+    <p data-t="kNote"></p>
+    <button class="btn cr" id="chk" data-t="kChk"></button>
+  </div>
+  <div class="done"><h3 data-t="kOkH"></h3><p data-t="kOkP"></p><button class="btn line" id="cont" data-t="kKeep"></button></div>
+</aside>
+
+<script>
+(function(){
+  /* [slug, en, es, price, was, cats, hasColour, tag] */
+  var P=[
+    ['50-roses-bouquet','50 Roses Bouquet','Ramo de 50 rosas',83,140,'r50',1,'b1'],
+    ['100-roses-bouquet','100 Roses Bouquet','Ramo de 100 rosas',156,200,'r100',1,'b2'],
+    ['50-roses-5-sunflowers','50 Roses & 5 Sunflowers','50 rosas y 5 girasoles',114,205,'r50',1,'b3'],
+    ['24-sunflowers-bouquet','24 Sunflowers Bouquet','Ramo de 24 girasoles',126,240,'sun',0,'b4'],
+    ['24-roses-bouquet','24 Roses Bouquet','Ramo de 24 rosas',45,85,'r24',1],
+    ['24-roses-diamonds','24 Roses with Diamonds','24 rosas con diamantes',54,125,'r24',1],
+    ['24-roses-accessories','24 Roses with Accessories','24 rosas con accesorios',54,95,'r24',1],
+    ['24-roses-1-sunflower','24 Roses & 1 Sunflower','24 rosas y 1 girasol',51,125,'r24',1],
+    ['24-roses-1-sunflower-accessories','24 Roses & 1 Sunflower with Accessories','24 rosas y 1 girasol con accesorios',60,106,'r24',1],
+    ['50-roses-diamonds','50 Roses with Diamonds','50 rosas con diamantes',101,205,'r50',1],
+    ['50-roses-diamonds-accessories','50 Roses with Diamonds & Accessories','50 rosas con diamantes y accesorios',110,0,'r50',1,'prem'],
+    ['50-roses-5-sunflowers-accessories','50 Roses & 5 Sunflowers with Accessories','50 rosas y 5 girasoles con accesorios',123,210,'r50',1],
+    ['100-roses-diamonds','100 Roses with Diamonds','100 rosas con diamantes',192,420,'r100',1],
+    ['100-roses-accessories','100 Roses with Accessories','100 rosas con accesorios',165,295,'r100',1],
+    ['100-roses-diamonds-accessories','100 Roses with Diamonds & Accessories','100 rosas con diamantes y accesorios',201,345,'r100',1],
+    ['12-sunflowers-bouquet','12 Sunflowers Bouquet','Ramo de 12 girasoles',63,120,'sun',0],
+    ['50-sunflowers-bouquet','50 Sunflowers Bouquet','Ramo de 50 girasoles',252,420,'sun',0],
+    ['buchon-200-roses','Buchón 200 Roses','Buchón de 200 rosas',325,740,'buch',1],
+    ['buchon-300-roses','Buchón 300 Roses','Buchón de 300 rosas',480,700,'buch',1],
+    ['buchon-400-roses','Buchón 400 Roses','Buchón de 400 rosas',650,950,'buch',1],
+    ['buchon-200-roses-accessories','Buchón 200 Roses with Accessories','Buchón de 200 rosas con accesorios',335,585,'buch',1],
+    ['funeral-cross','Funeral Cross','Cruz fúnebre',230,250,'fun',0],
+    ['funeral-wreath','Funeral Wreath','Corona fúnebre',270,300,'fun',0],
+    ['clear-glass-bouquet-vase','Clear Glass Bouquet Vase','Florero de vidrio transparente',20,30,'add',0],
+    ['3-butterflies-accessory','3 Butterflies Accessory','Accesorio de 3 mariposas',10,15,'add',0],
+    ['large-crown','Large Crown','Corona grande',15,22,'add',0],
+    ['premium-flower-crown','Premium Flower Crown','Corona premium de flores',25,47,'add',0],
+    ['small-bear','Small Bear','Oso pequeño',15,0,'add',0],
+    ['medium-bear','Medium Bear','Oso mediano',25,0,'add',0],
+    ['large-bear','Large Bear','Oso grande',40,0,'add',0]
+  ].map(function(a){return {i:a[0],en:a[1],es:a[2],p:a[3],w:a[4],c:a[5],col:a[6],t:a[7]}});
+  var COLORS=[['Red','Rojo','#c0121f'],['Pink','Rosa','#f08ab0'],['White','Blanco','#ffffff'],['Yellow','Amarillo','#f6d13a'],['Purple','Morado','#7a3fa0'],['Fuchsia','Fucsia','#d3207a'],['Orange','Naranja','#f28a1c'],['Orange tip','Punta naranja','#e8a04a'],['Blue','Azul','#2f6fd0'],['Mix','Mixto','conic-gradient(#c0121f,#f6d13a,#2f6fd0,#d3207a,#c0121f)']];
+  var SHOPS=[
+    {n:'South Houston',a:'3328 Berkley St, Houston, TX 77017'},
+    {n:'North Houston',a:'2835 Rigel Rd, Houston, TX 77088'},
+    {n:'Dallas',a:'3534 Meyers St, Dallas, TX 75215'},
+    {n:'Memphis',a:'830 Colonial Rd, Memphis, TN 38117'}
+  ];
+  var T={
+    en:{topMsg:'Order before',topB:'7 PM for same-day delivery',nShop:'Shop',nBuch:'Buchón',nEv:'Events',nShops:'Our shops',nFaq:'FAQ',
+      hKick:'Houston · Dallas · Memphis',hH1:'Roses by the dozen. <em>Love by the hundred.</em>',hLead:'Hand-arranged in four flower shops and delivered today. Choose your size, pick your colour and we take it from there.',hCta:'Shop flowers',hCall:'Call (833) 627-7356',
+      s1:'507+ Google reviews',s2:'flower shops',s3b:'Daily',s3:'open 9 AM–10 PM',dOff:'off',best:'Best seller',
+      szK:'Pick your size',szH:'How many <em>roses?</em>',szL:'From a sweet two dozen to a giant buchón. Tap a size to see the arrangements.',
+      from:'from',roses24:'24 Roses',roses24s:'Two dozen, hand-arranged',roses50:'50 Roses',roses50s:'Our most-gifted size',roses100:'100 Roses',roses100s:'For moments that need no words',buchon:'Buchón',buchons:'Giant bouquets, 200 to 400 roses',
+      shK:'The shop',shH:'Fresh, <em>hand-made</em> and on sale',shL:'Real arrangements and prices, with colour of your choice on roses. Add to your cart and pick a delivery block. This is a sample cart.',
+      sort:'Sort',sF:'Featured',sA:'Price: low to high',sD:'Price: high to low',add:'Add to cart',all:'All',r24:'24 Roses',r50:'50 Roses',r100:'100 Roses',sun:'Sunflowers',buch:'Buchón',fun:'Funeral',addc:'Add-ons',
+      items:' arrangements',item:' arrangement',b1:'#1 Best seller',b2:'#2 Best seller',b3:'#3 Best seller',b4:'#4 Best seller',prem:'Premium',
+      dK:'Same-day delivery',dH:'Today, in <em>your time block.</em>',dP1:'Order before 7 PM and we deliver today, straight from the shop. Choose the block that suits the recipient. Ordering later? Schedule it for tomorrow or any day you like.',
+      f1b:'Delivery from $20',f1s:'Depends on the drive time. The exact fee shows at checkout, before you pay.',f2b:'Free pickup',f2s:'At any of our four shops, ready in as little as 15 minutes.',f3b:'A photo before it leaves',f3s:'Ask in the delivery notes and we send you a picture of your finished bouquet.',f4b:'Track your order',f4s:'Check the status any time with your order number. We deliver every day, Sundays too.',
+      eK:'Weddings, quinceañeras & events',eH:'Centerpieces <em>priced by the table.</em>',eL:'Fresh rose centerpieces for every table, handmade at your local shop and delivered to your venue. Any colour, same price. Book about 2 weeks ahead.',
+      cH:'Estimate your event',cTables:'Tables',cNo:'Centerpiece',cVase:'With vase',cTb:'per table',cEst:'Estimate',cName:'Your name',cPhone:'Phone',cBtn:'Request a free quote',cOkH:'Thank you!',cOkP:'This is a sample form, so nothing was sent. On the real site, Maps Flowers would call you with a price.',
+      n20:'20 tables with a bride or quinceañera bouquet: $590, or $990 with vases.',nx:'Delivery is quoted by distance, or pick up for free. Final price confirmed on a quick call.',
+      lK:'Four flower shops',lH:'Find your <em>nearest shop</em>',lL:'Open every day from 9 AM to 10 PM, with free parking at the shop and free street parking nearby.',lDir:'Get directions',hrs:'Open daily 9 AM–10 PM',
+      rK:'Google reviews',rH:'Loved by <em>our customers</em>',rS:'507+ reviews on Google',
+      qK:'Questions',qH:'Before you <em>order</em>',qL:'Everything about same-day delivery, pickup and payment.',
+      fHrs:'Open daily 9 AM–10 PM',mCall:'Call now',mCart:'View cart',
+      kTitle:'Your cart',kDate:'Delivery date',kBlock:'Time block',kSub:'Subtotal',kNote:'Delivery starts at $20 and tax is added at checkout. Sample cart, no payment is taken.',kChk:'Checkout',kOkH:'Thank you!',kOkP:'This is a sample checkout, so no order was placed. On the real site you would add the recipient and pay by card, PayPal, Zelle, Cash App or Venmo.',kKeep:'Keep browsing',kEmpty:'Your cart is empty.',kRm:'Remove',kCol:'Colour',open:'Open now',closed:'Closed now'},
+    es:{topMsg:'Ordena antes de las',topB:'7 PM para entrega el mismo día',nShop:'Tienda',nBuch:'Buchón',nEv:'Eventos',nShops:'Sucursales',nFaq:'Preguntas',
+      hKick:'Houston · Dallas · Memphis',hH1:'Rosas por docenas. <em>Amor por cientos.</em>',hLead:'Arreglados a mano en cuatro florerías y entregados hoy. Elige el tamaño, el color y nosotros hacemos el resto.',hCta:'Ver flores',hCall:'Llama al (833) 627-7356',
+      s1:'+507 reseñas en Google',s2:'florerías',s3b:'Diario',s3:'abierto 9 AM–10 PM',dOff:'menos',best:'Más vendido',
+      szK:'Elige tu tamaño',szH:'¿Cuántas <em>rosas?</em>',szL:'Desde dos docenas hasta un buchón gigante. Toca un tamaño para ver los ramos.',
+      from:'desde',roses24:'24 rosas',roses24s:'Dos docenas, hechas a mano',roses50:'50 rosas',roses50s:'Nuestro tamaño más regalado',roses100:'100 rosas',roses100s:'Para momentos sin palabras',buchon:'Buchón',buchons:'Ramos gigantes, de 200 a 400 rosas',
+      shK:'La tienda',shH:'Frescas, <em>hechas a mano</em> y en oferta',shL:'Ramos y precios reales, con el color que tú elijas en las rosas. Agrega al carrito y escoge tu horario de entrega. Carrito de muestra.',
+      sort:'Ordenar',sF:'Destacados',sA:'Precio: menor a mayor',sD:'Precio: mayor a menor',add:'Agregar al carrito',all:'Todos',r24:'24 rosas',r50:'50 rosas',r100:'100 rosas',sun:'Girasoles',buch:'Buchón',fun:'Fúnebres',addc:'Extras',
+      items:' arreglos',item:' arreglo',b1:'#1 Más vendido',b2:'#2 Más vendido',b3:'#3 Más vendido',b4:'#4 Más vendido',prem:'Premium',
+      dK:'Entrega el mismo día',dH:'Hoy, en <em>tu horario.</em>',dP1:'Ordena antes de las 7 PM y entregamos hoy, directo de la florería. Elige el horario que le convenga a quien lo recibe. ¿Más tarde? Prográmalo para mañana o el día que quieras.',
+      f1b:'Entrega desde $20',f1s:'Depende del tiempo de manejo. El costo exacto aparece antes de pagar.',f2b:'Recoge gratis',f2s:'En cualquiera de nuestras cuatro tiendas, listo en 15 minutos.',f3b:'Foto antes de salir',f3s:'Pídelo en las notas de entrega y te enviamos una foto de tu ramo terminado.',f4b:'Rastrea tu pedido',f4s:'Consulta el estado con tu número de pedido. Entregamos todos los días, también domingos.',
+      eK:'Bodas, quinceañeras y eventos',eH:'Centros de mesa <em>por mesa.</em>',eL:'Centros de mesa con rosas frescas, hechos en tu florería y entregados en tu salón. Cualquier color, mismo precio. Reserva con unas 2 semanas.',
+      cH:'Calcula tu evento',cTables:'Mesas',cNo:'Centro de mesa',cVase:'Con florero',cTb:'por mesa',cEst:'Estimado',cName:'Tu nombre',cPhone:'Teléfono',cBtn:'Pedir cotización gratis',cOkH:'¡Gracias!',cOkP:'Este es un formulario de muestra, no se envió nada. En el sitio real, Maps Flowers te llamaría con un precio.',
+      n20:'20 mesas con ramo para novia o quinceañera: $590, o $990 con floreros.',nx:'La entrega se cotiza por distancia, o recoge gratis. El precio final se confirma en una llamada rápida.',
+      lK:'Cuatro florerías',lH:'Encuentra tu <em>sucursal más cercana</em>',lL:'Abiertos todos los días de 9 AM a 10 PM, con estacionamiento gratis en la tienda y en la calle.',lDir:'Cómo llegar',hrs:'Abierto diario 9 AM–10 PM',
+      rK:'Reseñas en Google',rH:'Queridos por <em>nuestros clientes</em>',rS:'+507 reseñas en Google',
+      qK:'Preguntas',qH:'Antes de <em>ordenar</em>',qL:'Todo sobre entrega el mismo día, recoger en tienda y formas de pago.',
+      fHrs:'Abierto diario 9 AM–10 PM',mCall:'Llamar',mCart:'Ver carrito',
+      kTitle:'Tu carrito',kDate:'Fecha de entrega',kBlock:'Horario',kSub:'Subtotal',kNote:'La entrega inicia en $20 y el impuesto se suma al pagar. Carrito de muestra, no se cobra nada.',kChk:'Pagar',kOkH:'¡Gracias!',kOkP:'Este es un pago de muestra, no se hizo ningún pedido. En el sitio real agregarías al destinatario y pagarías con tarjeta, PayPal, Zelle, Cash App o Venmo.',kKeep:'Seguir viendo',kEmpty:'Tu carrito está vacío.',kRm:'Quitar',kCol:'Color',open:'Abierto ahora',closed:'Cerrado ahora'}
+  };
+  var FAQ=[
+    ['Do you offer same-day delivery?','Yes! Order before 7 PM and we deliver today, in the time block you choose. Ordering later? Schedule it for tomorrow or any later date at checkout.','¿Hacen entregas el mismo día?','¡Sí! Ordena antes de las 7 PM y entregamos hoy, en el horario que elijas. ¿Más tarde? Prográmalo para mañana o cualquier fecha al pagar.'],
+    ['How much is delivery?','Delivery starts at $20 and depends on the drive time from the shop. The exact fee shows at checkout before you pay.','¿Cuánto cuesta la entrega?','La entrega inicia en $20 y depende del tiempo de manejo desde la tienda. El costo exacto aparece antes de pagar.'],
+    ['Can I pick up in the shop?','Yes, at any of our four shops, free. Pickup is from 9:30 AM to 10 PM, and your order can be ready in as little as 15 minutes; larger bouquets take a little longer.','¿Puedo recoger en la tienda?','Sí, en cualquiera de nuestras cuatro tiendas, sin costo. Se recoge de 9:30 AM a 10 PM y tu pedido puede estar listo en 15 minutos; los ramos grandes tardan un poco más.'],
+    ['Can I choose the colour?','Yes! Choose the colour when you order, or call us for special requests. The rose count and colour you choose are always exact; the wrapping colour and greenery depend on what we have that day.','¿Puedo elegir el color?','¡Sí! Elige el color al ordenar o llámanos para pedidos especiales. La cantidad de rosas y el color que elijas son siempre exactos; el color del envoltorio y el follaje dependen de lo que haya ese día.'],
+    ['What payment methods do you accept?','Online: credit or debit card, PayPal, Zelle, Cash App or Venmo. At the shop: cash, Zelle, Cash App, Venmo, PayPal, or card.','¿Qué formas de pago aceptan?','En línea: tarjeta de crédito o débito, PayPal, Zelle, Cash App o Venmo. En la tienda: efectivo, Zelle, Cash App, Venmo, PayPal o tarjeta.'],
+    ['Do the roses have thorns?','No. Our florists remove the thorns before your bouquet goes out.','¿Las rosas tienen espinas?','No. Nuestros floristas quitan las espinas antes de que salga tu ramo.'],
+    ['How long do the flowers last?','With care, most bouquets last 5–10 days. Trim the stems at an angle, use clean water, change it every 1–2 days, and keep them away from sun, heat and ripening fruit.','¿Cuánto duran las flores?','Con cuidado, la mayoría de los ramos duran de 5 a 10 días. Corta los tallos en diagonal, usa agua limpia, cámbiala cada 1–2 días y aléjalos del sol, el calor y la fruta madura.']
+  ];
+  var lang='en';try{lang=localStorage.getItem('mf_lang')||'en'}catch(e){}
+  if(lang!=='es')lang='en';
+  var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+  var t=function(k){return T[lang][k]||k};
+  var money=function(v){return '$'+v.toFixed(2)};
+  var money0=function(v){return '$'+Math.round(v).toLocaleString('en-US')};
+  var cart={};try{cart=JSON.parse(localStorage.getItem('mf_cart')||'{}')}catch(e){}
+  function save(){try{localStorage.setItem('mf_cart',JSON.stringify(cart))}catch(e){}}
+  var byId={};P.forEach(function(p){byId[p.i]=p});
+  var filter='all',sort='f',tables=20,vase=0,shop=2;
+  var pname=function(p){return lang==='es'?p.es:p.en};
+  var cname=function(c){return lang==='es'?c[1]:c[0]};
+
+  function renderStatic(){
+    document.documentElement.lang=lang;
+    $$('[data-t]').forEach(function(e){e.innerHTML=t(e.dataset.t)});
+    $$('[data-ph]').forEach(function(e){e.placeholder=t(e.dataset.ph)});
+    $$('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang)});
+    var S=[['r24','roses24','roses24s',45,'24-roses-1-sunflower'],['r50','roses50','roses50s',83,'50-roses-bouquet'],['r100','roses100','roses100s',156,'100-roses-bouquet'],['buch','buchon','buchons',325,'buchon-300-roses']];
+    $('#sizes-grid').innerHTML=S.map(function(s){return '<button class="size" data-go="'+s[0]+'"><img src="img/'+s[4]+'.jpg" alt="" loading="lazy"><span class="tx"><b>'+t(s[1])+'</b><span>'+t(s[2])+'</span><i>'+t('from')+' $'+s[3]+'</i></span></button>'}).join('');
+    var C=[['all','all'],['r24','r24'],['r50','r50'],['r100','r100'],['sun','sun'],['buch','buch'],['fun','fun'],['add','addc']];
+    $('#chips').innerHTML=C.map(function(c){return '<button class="chip" data-f="'+c[0]+'" aria-pressed="'+(filter===c[0])+'">'+t(c[1])+'</button>'}).join('');
+    $('#sort').innerHTML='<option value="f">'+t('sF')+'</option><option value="a">'+t('sA')+'</option><option value="d">'+t('sD')+'</option>';
+    $('#sort').value=sort;
+    $('#cols').innerHTML=COLORS.map(function(c){return '<span><i style="background:'+c[2]+'"></i>'+cname(c)+'</span>'}).join('');
+    $('#faqs').innerHTML=FAQ.map(function(f,i){var o=lang==='es'?2:0;return '<details'+(i===0?' open':'')+'><summary>'+f[o]+'</summary><p>'+f[o+1]+'</p></details>'}).join('');
+    renderShops();draw();render();calc();status();
+  }
+  function renderShops(){
+    $('#sl').innerHTML=SHOPS.map(function(s,i){return '<button data-shop="'+i+'" aria-pressed="'+(i===shop)+'"><b>'+s.n+'</b><span>'+s.a+'</span><small>'+t('hrs')+'</small></button>'}).join('');
+    var s=SHOPS[shop],q=encodeURIComponent('Maps Flowers '+s.a);
+    $('#map').src='https://maps.google.com/maps?q='+encodeURIComponent(s.a)+'&output=embed';
+    $('#mp').textContent=s.a;
+    $('#dir').href='https://www.google.com/maps/search/?api=1&query='+q;
+  }
+  function list(){
+    var l=P.filter(function(p){return filter==='all'||p.c===filter||(filter==='r50'&&false)});
+    if(sort==='a')l=l.slice().sort(function(a,b){return a.p-b.p});
+    if(sort==='d')l=l.slice().sort(function(a,b){return b.p-a.p});
+    return l;
+  }
+  function draw(){
+    var l=list();
+    $('#grid').innerHTML=l.map(function(p){
+      var off=p.w?Math.round((1-p.p/p.w)*100):0;
+      return '<article class="prod"><div class="ph"><img src="img/'+p.i+'.jpg" alt="'+pname(p)+'" loading="lazy" width="760" height="760">'+(off?'<span class="off">−'+off+'%</span>':'')+(p.t?'<span class="tag">'+t(p.t)+'</span>':'')+'</div><div class="bd"><h3>'+pname(p)+'</h3><div class="pr"><b>$'+p.p+'</b>'+(p.w?'<s>$'+p.w+'</s>':'')+'</div><button class="add" data-add="'+p.i+'">'+t('add')+'</button></div></article>';
+    }).join('');
+    $('#count').textContent=l.length+(l.length===1?t('item'):t('items'));
+  }
+  function setFilter(f){filter=f;$$('.chip').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.f===f)});draw()}
+  function render(){
+    var ids=Object.keys(cart).filter(function(k){return byId[k]&&cart[k].q>0}),n=0,s=0;
+    $('#items').innerHTML=ids.length?ids.map(function(k){var p=byId[k],c=cart[k];n+=c.q;s+=p.p*c.q;
+      var sel=p.col?'<select data-col="'+k+'" aria-label="'+t('kCol')+'">'+COLORS.map(function(x,i){return '<option value="'+i+'"'+(+c.c===i?' selected':'')+'>'+t('kCol')+': '+cname(x)+'</option>'}).join('')+'</select>':'';
+      return '<div class="li"><img src="img/'+k+'.jpg" alt=""><div><b>'+pname(p)+'</b><small>'+money(p.p)+'</small>'+sel+'<div class="qty"><button data-q="-1" data-id="'+k+'" aria-label="−">−</button><span>'+c.q+'</span><button data-q="1" data-id="'+k+'" aria-label="+">+</button></div></div><div><b>'+money(p.p*c.q)+'</b><button class="rm" data-rm="'+k+'">'+t('kRm')+'</button></div></div>'}).join('')
+      :'<p class="empty">'+t('kEmpty')+'</p>';
+    $('#sub').textContent=money(s);
+    var cc=$('#cnt');cc.textContent=n;cc.classList.toggle('on',n>0);
+    $('#chk').disabled=!ids.length;$('#chk').style.opacity=ids.length?1:.5;
+    $('#mcart').textContent=n?t('mCart')+' ('+n+')':t('mCart');
+  }
+  function calc(){
+    var per=vase?49.5:29.5,tot=tables*per;
+    $('#tb').textContent=tables;$('#est').textContent=money0(tot);
+    $('#v0').setAttribute('aria-pressed',!vase);$('#v1').setAttribute('aria-pressed',!!vase);
+    $('#note').textContent=tables===20?t('n20'):t('nx');
+    var r=$('#rng');r.style.background='';
+  }
+  function status(){
+    try{
+      var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};
+      parts.forEach(function(x){o[x.type]=x.value});
+      var m=(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10),isOpen=m>=9*60&&m<22*60,st=$('#st');
+      st.hidden=false;st.textContent=isOpen?t('open'):t('closed');st.classList.toggle('o',isOpen);
+    }catch(e){}
+  }
+  function open(){$('#panel').classList.remove('fin');$('#panel').classList.add('on');$('#scrim').classList.add('on')}
+  function close(){$('#panel').classList.remove('on');$('#scrim').classList.remove('on')}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-add]');
+    if(a){var k=a.dataset.add;cart[k]=cart[k]||{q:0,c:0};cart[k].q++;save();render();open();return}
+    var q=e.target.closest('[data-q]');
+    if(q){var id=q.dataset.id;cart[id].q=Math.max(0,cart[id].q+parseInt(q.dataset.q));if(!cart[id].q)delete cart[id];save();render();return}
+    var r=e.target.closest('[data-rm]');
+    if(r){delete cart[r.dataset.rm];save();render();return}
+    var l=e.target.closest('[data-lang]');
+    if(l){lang=l.dataset.lang;try{localStorage.setItem('mf_lang',lang)}catch(x){}renderStatic();return}
+    var sh=e.target.closest('[data-shop]');
+    if(sh){shop=+sh.dataset.shop;renderShops();return}
+    var g=e.target.closest('[data-go]');
+    if(g){e.preventDefault();setFilter(g.dataset.go);document.body.classList.remove('menu');document.getElementById('shop').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
+    var c=e.target.closest('.chip');
+    if(c){setFilter(c.dataset.f)}
+  });
+  document.addEventListener('change',function(e){
+    if(e.target.id==='sort'){sort=e.target.value;draw()}
+    if(e.target.dataset&&e.target.dataset.col){cart[e.target.dataset.col].c=+e.target.value;save()}
+  });
+  $('#rng').addEventListener('input',function(){tables=+this.value;calc()});
+  $('#v0').addEventListener('click',function(){vase=0;calc()});
+  $('#v1').addEventListener('click',function(){vase=1;calc()});
+  $('#cartbtn').addEventListener('click',open);$('#mcart').addEventListener('click',open);
+  $('#cx').addEventListener('click',close);$('#scrim').addEventListener('click',close);$('#cont').addEventListener('click',close);
+  $('#chk').addEventListener('click',function(){cart={};save();render();$('#panel').classList.add('fin')});
+  var b=document.body,bg=$('.burger');
+  bg.addEventListener('click',function(){var o=b.classList.toggle('menu');bg.setAttribute('aria-expanded',o)});
+  $$('.drawer a').forEach(function(a){a.addEventListener('click',function(){b.classList.remove('menu')})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();b.classList.remove('menu')}});
+  $('#f').addEventListener('submit',function(e){e.preventDefault();$('#calc').classList.add('sent')});
+  var dd=$('#dd');try{dd.min=new Date().toISOString().slice(0,10)}catch(e){}
+  renderStatic();
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+    $$('.rv').forEach(function(r){io.observe(r)});
+  }else{$$('.rv').forEach(function(r){r.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
