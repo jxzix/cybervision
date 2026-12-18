@@ -4,63 +4,65 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="theme-color" content="#14100d">
+<meta name="theme-color" content="#14110e">
 <title>Barbería Alemán · Coyoacán, CDMX</title>
-<meta name="description" content="Barbería Alemán en Coyoacán: corte a tijera, fade y ritual de barba. Desde 2018. Reserva tu cita en línea.">
+<meta name="description" content="Barbería Alemán en Coyoacán: corte a tijera, fade y ritual de barba. Desde 2018. Agenda tu cita en línea.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --carbon:#14100d;
-  --carbon-2:#1b1612;
-  --carbon-3:#251e18;
-  --crema:#f4ead7;
-  --cobre:#c58b3f;
-  --cobre-claro:#e3b872;
-  --rojo:#a8262a;
-  --humo:#b5a893;
-  --linea:rgba(227,184,114,.2);
-  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
-  --label:"Oswald","Arial Narrow",Arial,sans-serif;
-  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ink:#2c2c2c;
+  --mute:#625e58;
+  --gold:#c69552;
+  --gold-d:#8a5f22;
+  --tan:#e8d6b2;
+  --cream:#f7f2e8;
+  --dark:#14110e;
+  --line:rgba(44,44,44,.12);
+  --sans:"Montserrat","Helvetica Neue",Arial,sans-serif;
   --nav-h:72px;
-  color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--carbon);color:var(--crema);font:400 1.05rem/1.65 var(--sans);-webkit-font-smoothing:antialiased;padding-inline:env(safe-area-inset-left,0px) env(safe-area-inset-right,0px)}
-img{max-width:100%;height:auto;display:block}
+body{margin:0;background:#fff;color:var(--ink);font:400 1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;padding-inline:env(safe-area-inset-left,0px) env(safe-area-inset-right,0px)}
+img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3,p,ul,figure,blockquote{margin:0}
+h1,h2,h3,h4,p,ul,figure,blockquote{margin:0}
 ul{padding:0;list-style:none}
-:focus-visible{outline:2px solid var(--cobre-claro);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
-.etiqueta{font:500 .85rem/1 var(--label);letter-spacing:.28em;text-transform:uppercase;color:var(--cobre-claro)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1140px,100% - 2.5rem);margin-inline:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg.i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+svg.i.f{fill:currentColor;stroke:none}
 
 /* botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font:500 .95rem/1 var(--label);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:1.05rem 1.7rem;border-radius:2px;border:1.5px solid var(--cobre);background:var(--cobre);color:var(--carbon);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn:hover{background:var(--cobre-claro);border-color:var(--cobre-claro)}
-.btn.ghost{background:transparent;color:var(--cobre-claro)}
-.btn.ghost:hover{background:rgba(227,184,114,.12)}
-.btn svg{width:18px;height:18px;flex:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font:500 .92rem/1 var(--sans);letter-spacing:.02em;text-decoration:none;padding:1.05rem 2rem;border-radius:999px;border:2px solid transparent;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:background .2s,color .2s,transform .2s,border-color .2s}
+.pill svg{color:var(--gold-d)}
+.pill:hover{background:var(--gold);transform:translateY(-2px)}
+.pill:hover svg{color:var(--ink)}
+.pill.oro{background:var(--gold);color:var(--ink)}
+.pill.oro svg{color:var(--ink)}
+.pill.oro:hover{background:#d6a966}
+.pill.borde{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);box-shadow:none}
+.pill.borde svg{color:#fff}
+.pill.borde:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.pill.sm{padding:.75rem 1.4rem;font-size:.82rem;box-shadow:none}
 
 /* barra superior */
-.nav{position:fixed;inset:0 0 auto;z-index:50;height:calc(var(--nav-h) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:transparent;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
-.nav.solid,.nav.abierto{background:var(--carbon);border-bottom-color:var(--linea)}
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:calc(var(--nav-h) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:transparent;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+.nav.solid,.nav.abierto{background:var(--tan);color:var(--ink);box-shadow:0 4px 18px rgba(0,0,0,.12)}
 .nav-in{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
-.marca{display:flex;align-items:center;gap:.75rem;text-decoration:none}
-.sello{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4383c,var(--rojo) 60%,#7a1a1d);display:grid;place-items:center;font:700 1.25rem/1 var(--serif);color:#f6d9a8;box-shadow:inset 0 0 0 2px rgba(246,217,168,.35)}
-.marca-t{display:flex;flex-direction:column;line-height:1}
-.marca-t b{font:600 1.35rem/1 var(--serif);letter-spacing:.14em}
-.marca-t small{font:500 .62rem/1 var(--label);letter-spacing:.5em;color:var(--cobre-claro);margin-top:.3rem;padding-left:.1em}
-.links{display:flex;align-items:center;gap:1.9rem}
-.links a{font:500 .85rem/1 var(--label);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--crema);opacity:.85;padding:.4rem 0;border-bottom:1px solid transparent}
-.links a:hover{opacity:1;border-bottom-color:var(--cobre)}
-.links .btn{padding:.85rem 1.3rem;opacity:1;color:var(--carbon);border-bottom:1.5px solid var(--cobre)}
-.burger{display:none;width:44px;height:44px;border:0;background:transparent;color:var(--crema);cursor:pointer;border-radius:4px}
+.marca{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.sello{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4383c,#a8262a 60%,#7a1a1d);display:grid;place-items:center;font:600 1.1rem/1 var(--sans);color:#f6d9a8;box-shadow:inset 0 0 0 2px rgba(246,217,168,.35)}
+.marca b{font:500 .95rem/1 var(--sans);letter-spacing:.3em}
+.links{display:flex;align-items:center;gap:1.8rem}
+.links a{display:inline-flex;align-items:center;gap:.5rem;font:500 .7rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:.5rem 0;opacity:.92}
+.links a:hover{opacity:1;color:var(--gold-d)}
+.nav:not(.solid):not(.abierto) .links a:hover{color:var(--gold)}
+.links svg{font-size:1.25em}
+.burger{display:none;width:44px;height:44px;border:0;background:transparent;color:inherit;cursor:pointer;border-radius:4px}
 .burger span,.burger span::before,.burger span::after{display:block;width:24px;height:2px;background:currentColor;position:relative;margin:auto;transition:transform .2s,background .2s}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0}
 .burger span::before{top:-7px}
@@ -69,244 +71,243 @@ ul{padding:0;list-style:none}
 .nav.abierto .burger span::before{top:0;transform:rotate(45deg)}
 .nav.abierto .burger span::after{top:0;transform:rotate(-45deg)}
 
-/* hero */
-.hero{min-height:100svh;display:flex;align-items:center;padding:calc(var(--nav-h) + env(safe-area-inset-top,0px) + 2rem) 0 4rem;background:radial-gradient(900px 500px at 85% 20%,rgba(197,139,63,.16),transparent 70%),var(--carbon)}
-.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
-.hero h1{font:700 clamp(2.8rem,6.4vw,5.2rem)/1.04 var(--serif);margin:1.2rem 0 1.4rem;letter-spacing:-.01em}
-.hero h1 em{font-style:italic;font-weight:600;color:var(--cobre-claro)}
-.hero p{max-width:46ch;color:#d9ccb5;font-size:1.15rem}
-.hero .cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
-.hero .dato{margin-top:2.4rem;display:flex;flex-wrap:wrap;gap:.6rem 1.8rem;font:500 .82rem/1 var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--humo)}
-.hero .dato span::before{content:"✦";color:var(--cobre);margin-right:.6rem}
-.marco{position:relative;justify-self:end;width:min(430px,100%)}
-.marco::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid var(--cobre);border-radius:200px 200px 6px 6px;opacity:.7}
-.marco img{position:relative;width:100%;aspect-ratio:3/4.2;object-fit:cover;object-position:50% 55%;border-radius:200px 200px 6px 6px}
-.marco .badge{position:absolute;left:-1.4rem;bottom:2.2rem;background:var(--carbon);border:1px solid var(--cobre);padding:1rem 1.2rem;text-align:center;z-index:2}
-.marco .badge b{display:block;font:700 2rem/1 var(--serif);color:var(--cobre-claro)}
-.marco .badge small{font:500 .7rem/1.3 var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--humo)}
-
-/* franja */
-.franja{background:var(--carbon-2);border-block:1px solid var(--linea)}
-.franja ul{display:grid;grid-template-columns:repeat(4,1fr)}
-.franja li{padding:1.5rem 1rem;text-align:center;font:500 .85rem/1.4 var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--crema);border-right:1px solid var(--linea)}
-.franja li:last-child{border-right:0}
-.franja li b{display:block;color:var(--cobre-claro);font-weight:500;font-size:1.05rem;margin-bottom:.2rem}
+/* portada */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;padding:calc(var(--nav-h) + 2rem) 0 4rem;background:linear-gradient(rgba(16,12,9,.58),rgba(16,12,9,.7)),url("img/hero-silla.jpg") 50% 58%/cover no-repeat;background-color:#14110e}
+.logo{display:inline-flex;flex-direction:column;align-items:center;margin-bottom:2.6rem}
+.logo i{display:block;width:100%;height:2px;background:#fff;opacity:.9}
+.logo b{font:200 clamp(3.2rem,10vw,6rem)/1.1 var(--sans);letter-spacing:.16em;padding:.2em .1em .2em .26em}
+.logo small{font:500 clamp(.7rem,1.6vw,.95rem)/1 var(--sans);letter-spacing:.7em;padding:.9rem 0 .9rem .7em;color:var(--tan)}
+.hero h1{font:300 clamp(1.35rem,3.6vw,2.5rem)/1.25 var(--sans);letter-spacing:.05em;text-transform:uppercase}
+.hero h3{font:400 clamp(1rem,2vw,1.3rem)/1.5 var(--sans);margin:.9rem 0 2.2rem;color:rgba(255,255,255,.92)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
 
 /* secciones */
 section{padding:6rem 0}
-.cabeza{text-align:center;max-width:640px;margin:0 auto 3.2rem}
-.cabeza h2{font:700 clamp(2.1rem,4.6vw,3.2rem)/1.12 var(--serif);margin:.9rem 0 1rem}
-.cabeza h2 em{font-style:italic;font-weight:600;color:var(--cobre-claro)}
-.cabeza p{color:var(--humo)}
-.alt{background:var(--carbon-2)}
-
-/* precios */
-.precios{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.caja{background:var(--carbon-2);border:1px solid var(--linea);padding:2rem 1.8rem 1.6rem}
-.alt .caja{background:var(--carbon)}
-.caja h3{font:600 1.5rem/1.2 var(--serif);margin-bottom:.3rem}
-.caja .sub{font:500 .75rem/1.4 var(--label);letter-spacing:.22em;text-transform:uppercase;color:var(--cobre-claro);margin-bottom:1.1rem}
-.fila{padding:.85rem 0;border-top:1px solid var(--linea)}
-.fila .l{display:flex;align-items:baseline;gap:.6rem}
-.fila .n{font:500 1.02rem/1.3 var(--sans);font-weight:700}
-.fila .p{flex:1;border-bottom:1.5px dotted rgba(227,184,114,.4);translate:0 -.28em;min-width:1rem}
-.fila .m{font:500 1.25rem/1 var(--label);color:var(--cobre-claro);letter-spacing:.04em;white-space:nowrap}
-.fila small{display:block;color:var(--humo);font-size:.9rem;line-height:1.45;margin-top:.25rem;max-width:42ch}
-.nota{margin-top:2.4rem;text-align:center;color:var(--humo);font-size:.95rem}
-.reserva{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
-
-/* estilos */
-.estilos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.estilos figure{position:relative;overflow:hidden;background:var(--carbon-3);border:1px solid var(--linea)}
-.estilos img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s}
-.estilos figure:hover img{transform:scale(1.04)}
+.cabeza{text-align:center;max-width:680px;margin:0 auto 3.4rem}
+.cabeza h2{font:700 clamp(1.8rem,4vw,2.5rem)/1.2 var(--sans)}
+.cabeza p{margin-top:1rem;color:var(--mute);font-weight:300;font-size:1.08rem}
+.sep{width:56px;height:3px;background:var(--gold);margin:1.4rem auto 0;border-radius:2px}
+.crema{background:var(--cream)}
 
 /* nosotros */
-.nos{display:grid;grid-template-columns:.9fr 1.1fr;gap:4.5rem;align-items:center}
-.nos-foto{position:relative}
-.nos-foto::after{content:"";position:absolute;inset:-16px 16px 16px -16px;border:1.5px solid var(--cobre);opacity:.6;z-index:0}
-.nos-foto img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
-.nos h2{font:700 clamp(2.1rem,4.4vw,3.1rem)/1.12 var(--serif);margin:.9rem 0 1.2rem}
-.nos h2 em{font-style:italic;font-weight:600;color:var(--cobre-claro)}
-.nos p{color:#d9ccb5;max-width:52ch}
-.nos blockquote{margin:2rem 0;padding-left:1.4rem;border-left:3px solid var(--cobre);font:italic 500 1.25rem/1.55 var(--serif);color:var(--crema)}
-.nos blockquote cite{display:block;margin-top:.8rem;font:500 .8rem/1 var(--label);letter-spacing:.22em;text-transform:uppercase;color:var(--cobre-claro);font-style:normal}
-.cifras{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:1.6rem}
-.cifras div b{display:block;font:700 2.4rem/1 var(--serif);color:var(--cobre-claro)}
-.cifras div span{font:500 .75rem/1.3 var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--humo)}
+.nos{display:grid;grid-template-columns:.85fr 1.15fr;gap:4.5rem;align-items:center}
+.nos-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.2)}
+.nos h2{font:700 clamp(1.8rem,3.6vw,2.4rem)/1.2 var(--sans)}
+.nos p{margin-top:1.2rem;color:var(--mute);font-weight:300;font-size:1.08rem;max-width:56ch}
+.nos blockquote{margin:2rem 0 0;padding-left:1.4rem;border-left:3px solid var(--gold);font:italic 400 1.1rem/1.65 var(--sans);color:var(--ink)}
+.nos blockquote cite{display:block;margin-top:.7rem;font:600 .72rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d);font-style:normal}
+.cifras{display:flex;gap:2.6rem;flex-wrap:wrap;margin-top:2.2rem}
+.cifras b{display:block;font:700 2.2rem/1 var(--sans);color:var(--gold-d)}
+.cifras span{font:500 .7rem/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 
-/* galería */
-.taller{columns:3;column-gap:1rem}
-.taller button{display:block;width:100%;margin:0 0 1rem;padding:0;border:1px solid var(--linea);background:var(--carbon-3);cursor:zoom-in;break-inside:avoid;overflow:hidden}
-.taller img{width:100%;height:auto;transition:transform .5s}
-.taller button:hover img{transform:scale(1.04)}
-dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:92vh;color:var(--crema)}
+/* precios */
+.precios{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;align-items:start}
+.caja{background:#fff;border-radius:6px;padding:2.2rem 1.9rem 1.6rem;box-shadow:0 8px 28px rgba(0,0,0,.08)}
+.caja h3{font:700 1.15rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+.caja .sub{font:300 .9rem/1.4 var(--sans);color:var(--mute);margin:.3rem 0 1.2rem}
+.fila{padding:.9rem 0;border-top:1px solid var(--line)}
+.fila .l{display:flex;align-items:baseline;gap:.6rem}
+.fila .n{font:600 .95rem/1.35 var(--sans)}
+.fila .p{flex:1;border-bottom:1.5px dotted rgba(138,95,34,.45);translate:0 -.25em;min-width:1rem}
+.fila .m{font:700 1.15rem/1 var(--sans);color:var(--gold-d);white-space:nowrap}
+.fila small{display:block;color:var(--mute);font-weight:300;font-size:.88rem;line-height:1.5;margin-top:.3rem}
+.nota{margin-top:2.4rem;text-align:center;color:var(--mute);font-weight:300;font-size:.95rem}
+.reserva{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
+.reserva .pill{box-shadow:0 6px 20px rgba(198,149,82,.35)}
+
+/* carrusel */
+.car{position:relative}
+.pista{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.5rem .25rem 1.6rem;scrollbar-width:thin;scrollbar-color:var(--gold) transparent;-webkit-overflow-scrolling:touch}
+.pista::-webkit-scrollbar{height:6px}
+.pista::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+.pista button{flex:none;scroll-snap-align:center;padding:0;border:0;background:#eee;border-radius:6px;overflow:hidden;cursor:zoom-in;box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.pista img{height:clamp(300px,44vw,470px);width:auto;transition:transform .5s}
+.pista button:hover img{transform:scale(1.03)}
+.flecha{position:absolute;top:calc(50% - 1.1rem);translate:0 -50%;width:48px;height:48px;border-radius:50%;border:0;background:var(--gold);color:var(--ink);font-size:1.4rem;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:2;display:grid;place-items:center}
+.flecha:hover{background:#d6a966}
+.flecha.a{left:-1.2rem}.flecha.s{right:-1.2rem}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:92vh;color:#fff}
 dialog.lb::backdrop{background:rgba(10,8,6,.94)}
 dialog.lb img{max-width:100%;max-height:86vh;margin:auto;object-fit:contain}
-.lb-b{position:fixed;top:50%;translate:0 -50%;width:48px;height:48px;border-radius:50%;border:1px solid var(--cobre);background:rgba(20,16,13,.8);color:var(--cobre-claro);font-size:1.5rem;cursor:pointer}
+.lb-b{position:fixed;top:50%;translate:0 -50%;width:48px;height:48px;border-radius:50%;border:0;background:var(--gold);color:var(--ink);font-size:1.5rem;cursor:pointer}
 .lb-b.prev{left:1rem}.lb-b.next{right:1rem}
-.lb-x{position:fixed;top:1rem;right:1rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--cobre);background:rgba(20,16,13,.8);color:var(--cobre-claro);font-size:1.3rem;cursor:pointer}
+.lb-x{position:fixed;top:1rem;right:1rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);color:var(--ink);font-size:1.2rem;cursor:pointer}
 
 /* equipo */
 .equipo{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.persona{text-align:center;background:var(--carbon);border:1px solid var(--linea);padding:2.4rem 1.6rem}
-.persona.fuerte{border-color:var(--cobre)}
-.mono{width:96px;height:96px;margin:0 auto 1.3rem;border-radius:50%;border:1.5px solid var(--cobre);display:grid;place-items:center;font:600 2rem/1 var(--serif);color:var(--cobre-claro);background:var(--carbon-3)}
-.persona h3{font:600 1.5rem/1.2 var(--serif)}
-.persona .rol{font:500 .75rem/1 var(--label);letter-spacing:.24em;text-transform:uppercase;color:var(--cobre-claro);margin:.5rem 0 1rem}
-.persona p{color:var(--humo);font-size:.98rem}
-.persona .cita{margin-top:1rem;font:italic 500 1.05rem/1.55 var(--serif);color:var(--crema)}
+.persona{text-align:center;background:#fff;border-radius:6px;padding:2.6rem 1.6rem 2.2rem;box-shadow:0 8px 28px rgba(0,0,0,.08)}
+.mono{width:116px;height:116px;margin:0 auto 1.4rem;border-radius:50%;display:grid;place-items:center;font:300 2.6rem/1 var(--sans);color:var(--gold-d);background:linear-gradient(145deg,#fbf6ea,#ead9b6);box-shadow:0 10px 26px rgba(0,0,0,.18),inset 0 0 0 2px rgba(198,149,82,.6)}
+.persona h3{font:700 1.05rem/1.25 var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.persona .rol{font:600 .75rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);margin:.6rem 0 1rem}
+.persona p{color:var(--mute);font-weight:300;font-size:.95rem;margin-bottom:1.4rem}
 
 /* reseñas */
 .resenas{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
-.resena{background:var(--carbon-2);border:1px solid var(--linea);padding:2rem 1.9rem}
-.alt .resena{background:var(--carbon)}
-.resena::before{content:"“";display:block;font:700 4rem/.6 var(--serif);color:var(--cobre);height:1.6rem}
-.resena p{color:#e3d7c0;font-size:1.02rem}
-.resena footer{margin-top:1.3rem;font:500 .8rem/1 var(--label);letter-spacing:.22em;text-transform:uppercase;color:var(--cobre-claro)}
+.resena{background:var(--cream);border-radius:6px;border-left:4px solid var(--gold);padding:2rem 1.9rem}
+.resena p{color:#3d3a36;font-weight:300;font-size:1rem}
+.resena footer{margin-top:1.2rem;font:600 .75rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d)}
 
-/* horario + contacto */
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
-.tarjeta{background:var(--carbon-2);border:1px solid var(--linea);padding:2.2rem 2rem}
-.tarjeta h3{font:600 1.6rem/1.2 var(--serif);margin-bottom:1rem}
-.estado{display:inline-flex;align-items:center;gap:.6rem;font:500 .82rem/1 var(--label);letter-spacing:.18em;text-transform:uppercase;padding:.55rem .9rem;border:1px solid var(--linea);margin-bottom:1.2rem;color:var(--humo)}
-.estado i{width:9px;height:9px;border-radius:50%;background:#777}
-.estado.on{color:#bfe3b4;border-color:rgba(120,190,110,.5)}
-.estado.on i{background:#6fcf5f}
-.estado.off{color:#e6b9b2;border-color:rgba(200,110,100,.5)}
-.estado.off i{background:#d9574b}
-.horas li{display:flex;justify-content:space-between;padding:.7rem 0;border-top:1px solid var(--linea);font:500 1rem/1 var(--sans)}
-.horas li span:last-child{font:500 1.05rem/1 var(--label);letter-spacing:.06em;color:var(--cobre-claro)}
-.horas li.hoy{color:var(--cobre-claro);font-weight:700}
-.horas li.hoy span:first-child::after{content:"Hoy";margin-left:.7rem;font:500 .7rem/1 var(--label);letter-spacing:.2em;text-transform:uppercase;background:var(--cobre);color:var(--carbon);padding:.25rem .5rem;vertical-align:middle}
-.datos li{padding:.9rem 0;border-top:1px solid var(--linea)}
-.datos li:first-child{border-top:0;padding-top:0}
-.datos .k{display:block;font:500 .75rem/1 var(--label);letter-spacing:.24em;text-transform:uppercase;color:var(--cobre-claro);margin-bottom:.4rem}
-.datos a{text-decoration:none;border-bottom:1px solid var(--linea)}
-.datos a:hover{border-bottom-color:var(--cobre)}
-.mapa{margin-top:2rem;border:1px solid var(--linea);overflow:hidden}
-.mapa iframe{display:block;width:100%;height:340px;border:0;filter:grayscale(.35) contrast(1.05)}
+/* agenda tu cita */
+.agenda{position:relative;color:#fff;background:linear-gradient(rgba(16,12,9,.78),rgba(16,12,9,.82)),url("img/taller-2.jpg") 50% 40%/cover no-repeat;background-color:#14110e}
+.agenda-in{display:grid;grid-template-columns:1fr .9fr;gap:4rem;align-items:center}
+.agenda h2{font:700 clamp(2rem,4.4vw,2.9rem)/1.15 var(--sans);color:var(--gold)}
+.agenda p{margin-top:1.2rem;font-weight:300;font-size:1.08rem;color:rgba(255,255,255,.88);max-width:46ch}
+.agenda .cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.encuentra{margin-top:2.4rem;display:flex;gap:1rem;align-items:flex-start}
+.encuentra svg{font-size:1.8rem;color:var(--gold);margin-top:.15rem}
+.encuentra h4{font:500 1.1rem/1.3 var(--sans);margin-bottom:.4rem}
+.encuentra address{font-style:normal;font-weight:300;font-size:.98rem;color:rgba(255,255,255,.85)}
+.horario{background:#fff;color:var(--ink);border-radius:6px;padding:2.4rem 2rem 2rem;box-shadow:0 20px 50px rgba(0,0,0,.45);text-align:center}
+.horario h3{font:400 1.7rem/1.2 var(--sans)}
+.estado{display:inline-flex;align-items:center;gap:.6rem;font:600 .72rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:.6rem 1rem;border-radius:999px;margin:1.1rem 0 .6rem;background:#eee;color:var(--mute)}
+.estado i{width:9px;height:9px;border-radius:50%;background:#999}
+.estado.on{background:#e4f3df;color:#2c6b22}.estado.on i{background:#3fae2d}
+.estado.off{background:#f8e3df;color:#8e2f24}.estado.off i{background:#d9574b}
+.horas li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem .4rem;border-top:1px solid var(--line);font:400 .92rem/1.2 var(--sans)}
+.horas li:first-child{border-top:0}
+.horas li b{font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem}
+.horas li.hoy{background:var(--cream);border-radius:4px;color:var(--gold-d)}
+.horas li.hoy b::after{content:"hoy";margin-left:.6rem;font-size:.62rem;letter-spacing:.14em;background:var(--gold);color:var(--ink);padding:.22rem .45rem;border-radius:3px;vertical-align:middle}
 
-/* cierre */
-.cierre{background:linear-gradient(180deg,rgba(20,16,13,.88),rgba(20,16,13,.94)),url("img/nosotros.jpg") 50% 35%/cover;text-align:center;padding:6.5rem 0}
-.cierre h2{font:700 clamp(2.1rem,5vw,3.4rem)/1.1 var(--serif);margin:1rem 0 1.2rem}
-.cierre h2 em{font-style:italic;color:var(--cobre-claro);font-weight:600}
-.cierre p{color:#d9ccb5;max-width:48ch;margin:0 auto 2rem}
+/* cómo llegar */
+.llegar{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
+.llegar h2{font:700 clamp(1.8rem,3.6vw,2.4rem)/1.2 var(--sans)}
+.datos{margin-top:1.6rem}
+.datos li{padding:1rem 0;border-top:1px solid var(--line)}
+.datos .k{display:block;font:600 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d);margin-bottom:.45rem}
+.datos a{text-decoration:none;border-bottom:1px solid rgba(138,95,34,.35)}
+.datos a:hover{border-bottom-color:var(--gold-d)}
+.mapa{border-radius:6px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.16)}
+.mapa iframe{display:block;width:100%;height:420px;border:0}
 
-footer.pie{background:#0f0c0a;border-top:1px solid var(--linea);padding:3rem 0 2.2rem}
-.pie-in{display:flex;flex-wrap:wrap;gap:1.6rem 3rem;align-items:center;justify-content:space-between}
+/* pie */
+footer.pie{border-top:1px solid var(--line);padding:2rem 0 2.2rem}
+.pie-in{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
 .pie nav{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem}
-.pie nav a{font:500 .8rem/1 var(--label);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--humo)}
-.pie nav a:hover{color:var(--cobre-claro)}
-.pie .copy{display:block;width:100%;text-align:center;color:#7c705f;font-size:.85rem;border-top:1px solid var(--linea);padding-top:1.4rem;margin-top:.4rem}
+.pie nav a{font:500 .72rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--mute)}
+.pie nav a:hover{color:var(--gold-d)}
+.pie .copy{font-size:.82rem;color:var(--mute);font-weight:300}
+.pie .copy a{text-decoration:underline;text-underline-offset:3px}
 
 /* móvil fijo */
 .barra-m{display:none}
-.wa-f{position:fixed;right:1.2rem;bottom:1.2rem;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.wa-f{position:fixed;right:1.2rem;bottom:1.2rem;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .wa-f svg{width:30px;height:30px;fill:#fff}
 
 /* aparición suave */
 .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.estilos img,.taller img{transition:none}}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.pista img,.pill{transition:none}}
 
 /* responsive */
+@media (max-width:1100px){
+  .links{gap:1.2rem}
+}
 @media (max-width:980px){
   section{padding:4.5rem 0}
   .links{display:none}
   .burger{display:block}
-  .nav.abierto .links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--carbon);border-bottom:1px solid var(--linea);padding:.6rem 1.25rem 1.4rem}
-  .nav.abierto .links a{padding:1rem 0;border-bottom:1px solid var(--linea);font-size:.95rem}
-  .nav.abierto .links .btn{margin-top:1rem;text-align:center;border-bottom:1.5px solid var(--cobre)}
-  .hero{min-height:auto;padding-bottom:3.5rem}
-  .hero-in{grid-template-columns:1fr;gap:3.2rem}
-  .marco{justify-self:center;width:min(360px,86%)}
-  .marco .badge{left:-.6rem}
-  .franja ul{grid-template-columns:1fr 1fr}
-  .franja li:nth-child(2){border-right:0}
-  .franja li:nth-child(-n+2){border-bottom:1px solid var(--linea)}
-  .precios{grid-template-columns:1fr}
-  .estilos{grid-template-columns:repeat(2,1fr)}
+  .nav.abierto .links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--tan);box-shadow:0 14px 24px rgba(0,0,0,.14);padding:.4rem 1.25rem 1.2rem}
+  .nav.abierto .links a{padding:1.05rem 0;border-bottom:1px solid rgba(44,44,44,.14);font-size:.8rem}
   .nos{grid-template-columns:1fr;gap:3rem}
   .nos-foto{max-width:420px;margin-inline:auto}
-  .taller{columns:2}
-  .equipo{grid-template-columns:1fr}
+  .precios{grid-template-columns:1fr}
+  .equipo{grid-template-columns:1fr;max-width:460px;margin-inline:auto}
   .resenas{grid-template-columns:1fr}
-  .dos{grid-template-columns:1fr}
+  .agenda-in{grid-template-columns:1fr;gap:3rem}
+  .llegar{grid-template-columns:1fr;gap:2.4rem}
+  .flecha.a{left:.2rem}.flecha.s{right:.2rem}
 }
 @media (max-width:720px){
-  body{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px))}
-  .hero h1{font-size:clamp(2.5rem,12vw,3.4rem)}
-  .barra-m{display:flex;gap:.7rem;position:fixed;inset:auto 0 0;z-index:45;padding:.8rem 1.1rem calc(.8rem + env(safe-area-inset-bottom,0px));background:var(--carbon);border-top:1px solid var(--linea)}
-  .barra-m .btn{flex:1;padding:1rem}
-  .barra-m .wa{flex:0 0 52px;padding:0;background:#25d366;border-color:#25d366}
-  .barra-m .wa svg{fill:#fff;width:26px;height:26px}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  .barra-m{display:flex;gap:.7rem;position:fixed;inset:auto 0 0;z-index:45;padding:.8rem 1.1rem calc(.8rem + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.1)}
+  .barra-m .pill{flex:1;padding:1rem;box-shadow:none}
+  .barra-m .wa{flex:0 0 52px;padding:0;background:#25d366}
+  .barra-m .wa svg{fill:#fff;width:26px;height:26px;color:#fff}
   .wa-f{display:none}
-  .caja{padding:1.6rem 1.3rem 1.2rem}
+  .caja{padding:1.8rem 1.3rem 1.2rem}
+  .horario{padding:2rem 1.2rem 1.4rem}
+  .flecha{display:none}
+  .pista img{height:clamp(280px,70vw,380px)}
+  .logo b{letter-spacing:.1em}
 }
 </style>
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.6-4 3.6-6 7.5-6s6.9 2 7.5 6"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6zM9 4v14M15 6v14"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4.5h8l9 9-8 8z"/><circle cx="8" cy="9" r="1.3"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8.5V7c0-.8.3-1.2 1.3-1.2H17V3h-2.6C11.6 3 10.5 4.6 10.5 6.8v1.7H8V12h2.5v9H14v-9h2.7l.4-3.5z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.5 6.5 2.1 12 2.1c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2.1-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.7 14.7 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="marca" href="#inicio" aria-label="Barbería Alemán, inicio">
       <span class="sello" aria-hidden="true">A</span>
-      <span class="marca-t"><b>ALEMÁN</b><small>BARBERÍA</small></span>
+      <b>ALEMÁN</b>
     </a>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="links"><span></span></button>
     <nav class="links" id="links" aria-label="Principal">
-      <a href="#servicios">Servicios</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#taller">Galería</a>
-      <a href="#resenas">Reseñas</a>
-      <a href="#contacto">Contacto</a>
-      <a class="btn" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener">Reservar cita</a>
+      <a href="#servicios"><svg class="i"><use href="#i-tag"/></svg>Servicios</a>
+      <a href="#equipo"><svg class="i"><use href="#i-users"/></svg>Equipo</a>
+      <a href="#llegar"><svg class="i"><use href="#i-map"/></svg>¿Cómo llegar?</a>
+      <a href="#agenda"><svg class="i"><use href="#i-cal"/></svg>Agenda tu cita</a>
+      <a href="https://www.facebook.com/brandon.aleman.5" target="_blank" rel="noopener"><svg class="i f"><use href="#i-fb"/></svg>Facebook</a>
+      <a href="https://www.instagram.com/alemanbarberia/" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>Instagram</a>
     </nav>
   </div>
 </header>
 
 <main>
 <section class="hero" id="inicio">
-  <div class="wrap hero-in">
-    <div>
-      <span class="etiqueta">Barbería · Coyoacán · Desde 2018</span>
-      <h1>El arte de la barbería <em>en cada corte</em></h1>
-      <p>Corte a tijera, fade y ritual de barba con toalla caliente. Técnica clásica, estilo de hoy y un lugar donde tu opinión es lo más importante.</p>
-      <div class="cta">
-        <a class="btn" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener">Reservar cita</a>
-        <a class="btn ghost" href="#servicios">Ver precios</a>
-      </div>
-      <div class="dato"><span>Parque San Andrés</span><span>Lun a Dom</span></div>
-    </div>
-    <div class="marco">
-      <img src="img/hero-silla.jpg" alt="Silla de barbero clásica de cuero en Barbería Alemán" width="1000" height="1698">
-      <div class="badge"><b>2018</b><small>La mejor barbería<br>de la zona</small></div>
+  <div class="wrap">
+    <div class="logo" aria-hidden="true"><i></i><b>ALEMÁN</b><i></i><small>BARBERÍA</small></div>
+    <h1>Barbería en Coyoacán</h1>
+    <h3>Corte a tijera · Fade · Ritual de barba</h3>
+    <div class="cta">
+      <a class="pill" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Agenda tu cita</a>
+      <a class="pill borde" href="#servicios">Ver precios</a>
     </div>
   </div>
 </section>
 
-<div class="franja">
-  <ul class="wrap">
-    <li><b>Corte a tijera</b>Técnica clásica</li>
-    <li><b>Fade</b>Degradado limpio</li>
-    <li><b>Ritual de barba</b>Toalla y espuma calientes</li>
-    <li><b>Reserva en línea</b>Elige día y hora</li>
-  </ul>
-</div>
+<section id="nosotros">
+  <div class="wrap nos">
+    <div class="nos-foto rv">
+      <img src="img/nosotros.jpg" alt="Barbero de pie junto a una silla clásica dentro de Barbería Alemán" loading="lazy" width="1000" height="1501">
+    </div>
+    <div class="rv">
+      <h2>La mejor barbería<br>desde el 2018</h2>
+      <div class="sep" style="margin-left:0"></div>
+      <p>En Barbería Alemán se trabaja con técnica, pero con mucho estilo. Cortes a tijera, fade y rituales de barba, en un espacio cómodo en pleno Parque San Andrés, Coyoacán.</p>
+      <blockquote>“Mi mayor recompensa es ver las sonrisas en el rostro de mis clientes cuando se miran en el espejo y se sienten seguros y felices. ¡No hay nada que prefiera hacer más que esto!”<cite>Enrique Alemán</cite></blockquote>
+      <div class="cifras">
+        <div><b>2018</b><span>Año de inicio</span></div>
+        <div><b>3</b><span>Barberos</span></div>
+        <div><b>7</b><span>Días a la semana</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section id="servicios">
+<section class="crema" id="servicios">
   <div class="wrap">
     <div class="cabeza rv">
-      <span class="etiqueta">Servicios y precios</span>
-      <h2>Cortes, barba y <em>paquetes</em></h2>
+      <h2>Servicios y precios</h2>
+      <div class="sep"></div>
       <p>Precios claros, sin sorpresas. Combina corte y barba y ahorra.</p>
     </div>
 
     <div class="precios">
       <article class="caja rv">
         <h3>Cortes</h3>
-        <div class="sub">3 tipos de corte</div>
+        <div class="sub">Técnica clásica, acabado preciso</div>
         <div class="fila"><div class="l"><span class="n">Corte básico a máquina</span><span class="p"></span><span class="m">$230</span></div><small>Clásico, limpio y rápido.</small></div>
         <div class="fila"><div class="l"><span class="n">Corte a tijera</span><span class="p"></span><span class="m">$300</span></div><small>Corte completo a tijera, con técnica.</small></div>
         <div class="fila"><div class="l"><span class="n">Corte fade</span><span class="p"></span><span class="m">$300</span></div><small>Degradado con acabado preciso.</small></div>
@@ -315,7 +316,7 @@ footer.pie{background:#0f0c0a;border-top:1px solid var(--linea);padding:3rem 0 2
 
       <article class="caja rv">
         <h3>Barba</h3>
-        <div class="sub">Tipos de barba</div>
+        <div class="sub">Toalla y espuma calientes</div>
         <div class="fila"><div class="l"><span class="n">Ritual de barba</span><span class="p"></span><span class="m">$300</span></div><small>Arreglo de barba y delineado, o rasurado en su totalidad, con toalla caliente y espuma caliente.</small></div>
         <div class="fila"><div class="l"><span class="n">Barba express</span><span class="p"></span><span class="m">$200</span></div><small>Arreglo de barba y delineado con gel para rasurar.</small></div>
       </article>
@@ -333,90 +334,64 @@ footer.pie{background:#0f0c0a;border-top:1px solid var(--linea);padding:3rem 0 2
     </div>
 
     <div class="reserva rv">
-      <a class="btn" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener">Reservar mi cita</a>
+      <a class="pill oro" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Reservar mi cita</a>
     </div>
     <p class="nota rv">Las reservaciones y horarios se gestionan en línea. El WhatsApp es solo para dudas o información adicional.</p>
   </div>
 </section>
 
-<section class="alt" id="estilos">
+<section id="galeria">
   <div class="wrap">
     <div class="cabeza rv">
-      <span class="etiqueta">Estilos más populares</span>
-      <h2>Lo que más <em>nos piden</em></h2>
-      <p>Cortes que salen de nuestra silla. Inspírate para el tuyo.</p>
+      <h2>Lo que sale de nuestra silla</h2>
+      <div class="sep"></div>
+      <p>Cortes, barba y el ambiente de la barbería. Inspírate para el tuyo.</p>
     </div>
-    <div class="estilos">
-      <figure class="rv"><img src="img/estilo-1.jpg" alt="Corte clásico peinado hacia atrás en cliente con canas" loading="lazy" width="480" height="640"></figure>
-      <figure class="rv"><img src="img/estilo-2.jpg" alt="Corte con fleco texturizado" loading="lazy" width="480" height="640"></figure>
-      <figure class="rv"><img src="img/estilo-3.jpg" alt="Fade con textura arriba" loading="lazy" width="480" height="640"></figure>
-      <figure class="rv"><img src="img/estilo-4.jpg" alt="Corte tipo hongo con degradado" loading="lazy" width="360" height="640"></figure>
-      <figure class="rv"><img src="img/estilo-5.jpg" alt="Corte clásico peinado de lado" loading="lazy" width="800" height="1066"></figure>
-      <figure class="rv"><img src="img/estilo-6.jpg" alt="Corte y barba completa" loading="lazy" width="800" height="1200"></figure>
-    </div>
-  </div>
-</section>
-
-<section id="nosotros">
-  <div class="wrap nos">
-    <div class="nos-foto rv">
-      <img src="img/nosotros.jpg" alt="Barbero apoyado en una silla clásica dentro de Barbería Alemán" loading="lazy" width="1000" height="1501">
-    </div>
-    <div class="rv">
-      <span class="etiqueta">Nosotros</span>
-      <h2>La mejor barbería <em>desde el 2018</em></h2>
-      <p>En Barbería Alemán se trabaja con técnica, pero con mucho estilo. Cortes a tijera, fade y rituales de barba, en un espacio cómodo en pleno Parque San Andrés, Coyoacán.</p>
-      <blockquote>“Mi mayor recompensa es ver las sonrisas en el rostro de mis clientes cuando se miran en el espejo y se sienten seguros y felices. ¡No hay nada que prefiera hacer más que esto!”<cite>Enrique Alemán</cite></blockquote>
-      <div class="cifras">
-        <div><b>2018</b><span>Año de inicio</span></div>
-        <div><b>3</b><span>Barberos</span></div>
-        <div><b>7</b><span>Días a la semana</span></div>
+    <div class="car rv">
+      <button class="flecha a" id="car-a" type="button" aria-label="Fotos anteriores">‹</button>
+      <div class="pista" id="pista" tabindex="0" aria-label="Galería de fotos">
+        <button type="button"><img src="img/taller-1.jpg" alt="Barbero peinando el cabello de un cliente con barba" loading="lazy" width="900" height="589"></button>
+        <button type="button"><img src="img/estilo-6.jpg" alt="Corte y barba completa" loading="lazy" width="800" height="1200"></button>
+        <button type="button"><img src="img/taller-2.jpg" alt="Barbero arreglando su cabello frente al espejo" loading="lazy" width="900" height="596"></button>
+        <button type="button"><img src="img/estilo-3.jpg" alt="Fade con textura arriba" loading="lazy" width="480" height="640"></button>
+        <button type="button"><img src="img/taller-3.jpg" alt="Perfil de un barbero concentrado" loading="lazy" width="900" height="600"></button>
+        <button type="button"><img src="img/estilo-1.jpg" alt="Corte clásico peinado hacia atrás en cliente con canas" loading="lazy" width="480" height="640"></button>
+        <button type="button"><img src="img/taller-6.jpg" alt="Entrada con letrero de cortes clásicos y afeitados" loading="lazy" width="900" height="600"></button>
+        <button type="button"><img src="img/estilo-2.jpg" alt="Corte con fleco texturizado" loading="lazy" width="720" height="1280"></button>
+        <button type="button"><img src="img/taller-5.jpg" alt="Tijeras profesionales en cajón de madera" loading="lazy" width="900" height="1350"></button>
+        <button type="button"><img src="img/estilo-4.jpg" alt="Corte tipo hongo con degradado" loading="lazy" width="360" height="640"></button>
+        <button type="button"><img src="img/taller-4.jpg" alt="Reloj y artículos clásicos en el mostrador" loading="lazy" width="900" height="600"></button>
+        <button type="button"><img src="img/estilo-5.jpg" alt="Corte clásico peinado de lado" loading="lazy" width="800" height="1066"></button>
+        <button type="button"><img src="img/taller-10.jpg" alt="Barbero sonriendo mientras corta a un cliente con barba" loading="lazy" width="900" height="1350"></button>
+        <button type="button"><img src="img/taller-8.jpg" alt="Corte a tijera sobre cabello húmedo" loading="lazy" width="900" height="1350"></button>
+        <button type="button"><img src="img/taller-9.jpg" alt="Capa de barbero con el nombre Alemán" loading="lazy" width="900" height="600"></button>
+        <button type="button"><img src="img/taller-7.jpg" alt="Rincón de la barbería con espejos y percheros" loading="lazy" width="900" height="1350"></button>
       </div>
+      <button class="flecha s" id="car-s" type="button" aria-label="Fotos siguientes">›</button>
     </div>
   </div>
 </section>
 
-<section class="alt" id="taller">
+<section class="crema" id="equipo">
   <div class="wrap">
     <div class="cabeza rv">
-      <span class="etiqueta">Galería</span>
-      <h2>El <em>taller</em></h2>
-      <p>Herramientas, detalles y el ambiente de la barbería.</p>
-    </div>
-    <div class="taller" id="galeria">
-      <button type="button" class="rv" data-i="0"><img src="img/taller-1.jpg" alt="Barbero peinando el cabello de un cliente con barba" loading="lazy" width="900" height="589"></button>
-      <button type="button" class="rv" data-i="1"><img src="img/taller-5.jpg" alt="Tijeras profesionales en cajón de madera" loading="lazy" width="900" height="1350"></button>
-      <button type="button" class="rv" data-i="2"><img src="img/taller-4.jpg" alt="Reloj y artículos clásicos en el mostrador" loading="lazy" width="900" height="600"></button>
-      <button type="button" class="rv" data-i="3"><img src="img/taller-10.jpg" alt="Barbero sonriendo mientras corta a un cliente con barba" loading="lazy" width="900" height="1350"></button>
-      <button type="button" class="rv" data-i="4"><img src="img/taller-6.jpg" alt="Entrada con letrero de cortes clásicos y afeitados" loading="lazy" width="900" height="600"></button>
-      <button type="button" class="rv" data-i="5"><img src="img/taller-2.jpg" alt="Barbero arreglando su cabello frente al espejo" loading="lazy" width="900" height="596"></button>
-      <button type="button" class="rv" data-i="6"><img src="img/taller-8.jpg" alt="Corte a tijera sobre cabello húmedo" loading="lazy" width="900" height="1350"></button>
-      <button type="button" class="rv" data-i="7"><img src="img/taller-3.jpg" alt="Perfil de un barbero concentrado" loading="lazy" width="900" height="600"></button>
-      <button type="button" class="rv" data-i="8"><img src="img/taller-7.jpg" alt="Rincón de la barbería con espejos y percheros" loading="lazy" width="900" height="1350"></button>
-      <button type="button" class="rv" data-i="9"><img src="img/taller-9.jpg" alt="Capa de barbero con el nombre Alemán" loading="lazy" width="900" height="600"></button>
-    </div>
-  </div>
-</section>
-
-<section id="equipo">
-  <div class="wrap">
-    <div class="cabeza rv">
-      <span class="etiqueta">Nuestro equipo</span>
-      <h2>Las manos detrás de <em>cada corte</em></h2>
+      <h2>Nuestro equipo</h2>
+      <div class="sep"></div>
+      <p>Elige con quién quieres tu corte y agenda en línea.</p>
     </div>
     <div class="equipo">
-      <article class="persona rv"><div class="mono" aria-hidden="true">J</div><h3>Jonathan</h3><div class="rol">Equipo Alemán</div><p>Lo más importante es tu opinión.</p></article>
-      <article class="persona fuerte rv"><div class="mono" aria-hidden="true">E</div><h3>Enrique Alemán</h3><div class="rol">Equipo Alemán</div><p>Lo más importante es tu opinión.</p><p class="cita">“Mi mayor recompensa es ver las sonrisas en el rostro de mis clientes.”</p></article>
-      <article class="persona rv"><div class="mono" aria-hidden="true">E</div><h3>Elihu</h3><div class="rol">Equipo Alemán</div><p>Lo más importante es tu opinión.</p></article>
+      <article class="persona rv"><div class="mono" aria-hidden="true">J</div><h3>Jonathan</h3><div class="rol">Barbero</div><p>Lo más importante es tu opinión.</p><a class="pill oro sm" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Agendar</a></article>
+      <article class="persona rv"><div class="mono" aria-hidden="true">E</div><h3>Enrique Alemán</h3><div class="rol">Barbero · Fundador</div><p>Lo más importante es tu opinión.</p><a class="pill oro sm" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Agendar</a></article>
+      <article class="persona rv"><div class="mono" aria-hidden="true">E</div><h3>Elihu</h3><div class="rol">Barbero</div><p>Lo más importante es tu opinión.</p><a class="pill oro sm" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Agendar</a></article>
     </div>
   </div>
 </section>
 
-<section class="alt" id="resenas">
+<section id="resenas">
   <div class="wrap">
     <div class="cabeza rv">
-      <span class="etiqueta">Reseñas</span>
-      <h2>Lo que dicen <em>nuestros clientes</em></h2>
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div class="sep"></div>
     </div>
     <div class="resenas">
       <article class="resena rv"><p>Excelente barbería. El barbero, Brandon, es un profesional. El lugar es pequeño pero bastante cómodo y fresco. La sala de espera es muy cómoda. La ubicación es ideal para ir a dar el rol en Coyoacán y pasear por sus callecitas.</p><footer>Giorgio B. Wolf</footer></article>
@@ -425,79 +400,80 @@ footer.pie{background:#0f0c0a;border-top:1px solid var(--linea);padding:3rem 0 2
       <article class="resena rv"><p>Me gustó un buen mi corte, creo es el que más me ha gustado en la vida. A diferencia de otras barberías más caras y más hipster, aquí se trabaja con técnica, pero con mucho estilo. Sin duda vuelvo.</p><footer>José Robledo López</footer></article>
     </div>
     <div class="reserva rv">
-      <a class="btn ghost" href="https://g.co/kgs/xqTXbC" target="_blank" rel="noopener">Déjanos tu reseña en Google</a>
+      <a class="pill oro" href="https://g.co/kgs/xqTXbC" target="_blank" rel="noopener">Déjanos tu reseña en Google</a>
     </div>
   </div>
 </section>
 
-<section id="contacto">
-  <div class="wrap">
-    <div class="cabeza rv">
-      <span class="etiqueta">Contacto</span>
-      <h2>Ven a <em>visitarnos</em></h2>
-      <p>Estamos en el Parque San Andrés, Coyoacán.</p>
+<section class="agenda" id="agenda">
+  <div class="wrap agenda-in">
+    <div class="rv">
+      <h2>Agenda tu cita</h2>
+      <p>Reserva en línea en menos de un minuto: elige tu servicio, tu barbero, el día y la hora. El WhatsApp es solo para dudas.</p>
+      <div class="cta">
+        <a class="pill" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Reservar en línea</a>
+        <a class="pill borde" href="https://wa.me/525573348329?text=%F0%9F%92%88%20%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20Barber%C3%ADa%20Alem%C3%A1n" target="_blank" rel="noopener"><svg class="i f"><use href="#i-wa"/></svg>Preguntar por WhatsApp</a>
+      </div>
+      <div class="encuentra">
+        <svg class="i"><use href="#i-pin"/></svg>
+        <div>
+          <h4>Nos encontramos en</h4>
+          <address>Pensylvania esq. Pallares y Portillo, Local 3<br>Parque San Andrés, Coyoacán, 04040 CDMX<br>citas@barberialeman.com</address>
+        </div>
+      </div>
     </div>
-    <div class="dos">
-      <div class="tarjeta rv">
-        <h3>Horario</h3>
-        <div class="estado" id="estado"><i></i><span>Consultando…</span></div>
-        <ul class="horas" id="horas">
-          <li data-d="1"><span>Lunes</span><span>9:00 – 21:00</span></li>
-          <li data-d="2"><span>Martes</span><span>9:00 – 21:00</span></li>
-          <li data-d="3"><span>Miércoles</span><span>9:00 – 21:00</span></li>
-          <li data-d="4"><span>Jueves</span><span>9:00 – 21:00</span></li>
-          <li data-d="5"><span>Viernes</span><span>9:00 – 21:00</span></li>
-          <li data-d="6"><span>Sábado</span><span>10:00 – 19:00</span></li>
-          <li data-d="0"><span>Domingo</span><span>10:00 – 19:00</span></li>
-        </ul>
-      </div>
-      <div class="tarjeta rv">
-        <h3>Datos</h3>
-        <ul class="datos">
-          <li><span class="k">Dirección</span>Pensylvania esq. Pallares y Portillo, Local 3<br>Parque San Andrés, Coyoacán, 04040 CDMX<br><a href="https://www.google.com/maps/search/?api=1&query=19.3463807,-99.15103" target="_blank" rel="noopener">Cómo llegar</a></li>
-          <li><span class="k">Teléfono</span><a href="tel:+525573348329">55 7334 8329</a></li>
-          <li><span class="k">Correo</span><a href="mailto:citas@barberialeman.com">citas@barberialeman.com</a></li>
-          <li><span class="k">Redes</span><a href="https://www.instagram.com/alemanbarberia/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/brandon.aleman.5" target="_blank" rel="noopener">Facebook</a></li>
-        </ul>
-      </div>
+    <div class="horario rv">
+      <h3>Horarios</h3>
+      <div class="estado" id="estado"><i></i><span>Consultando…</span></div>
+      <ul class="horas" id="horas">
+        <li data-d="1"><b>Lunes</b><span>9:00 AM – 9:00 PM</span></li>
+        <li data-d="2"><b>Martes</b><span>9:00 AM – 9:00 PM</span></li>
+        <li data-d="3"><b>Miércoles</b><span>9:00 AM – 9:00 PM</span></li>
+        <li data-d="4"><b>Jueves</b><span>9:00 AM – 9:00 PM</span></li>
+        <li data-d="5"><b>Viernes</b><span>9:00 AM – 9:00 PM</span></li>
+        <li data-d="6"><b>Sábado</b><span>10:00 AM – 7:00 PM</span></li>
+        <li data-d="0"><b>Domingo</b><span>10:00 AM – 7:00 PM</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="llegar">
+  <div class="wrap llegar">
+    <div class="rv">
+      <h2>¿Cómo llegar?</h2>
+      <div class="sep" style="margin-left:0"></div>
+      <ul class="datos">
+        <li><span class="k">Dirección</span>Pensylvania esq. Pallares y Portillo, Local 3<br>Parque San Andrés, Coyoacán, 04040 CDMX<br><a href="https://www.google.com/maps/search/?api=1&query=19.3463807,-99.15103" target="_blank" rel="noopener">Abrir en Google Maps</a></li>
+        <li><span class="k">Teléfono</span><a href="tel:+525573348329">55 7334 8329</a></li>
+        <li><span class="k">Correo</span><a href="mailto:citas@barberialeman.com">citas@barberialeman.com</a></li>
+        <li><span class="k">Redes</span><a href="https://www.instagram.com/alemanbarberia/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/brandon.aleman.5" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
     </div>
     <div class="mapa rv">
       <iframe title="Mapa de Barbería Alemán en Coyoacán" src="https://maps.google.com/maps?q=19.3463807,-99.15103&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </div>
 </section>
-
-<section class="cierre">
-  <div class="wrap rv">
-    <span class="etiqueta">Tu próximo corte</span>
-    <h2>Llega como llegas, <em>sal como nuevo</em></h2>
-    <p>Reserva en línea en menos de un minuto: elige tu servicio, el día y la hora.</p>
-    <a class="btn" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener">Reservar cita</a>
-  </div>
-</section>
 </main>
 
 <footer class="pie">
   <div class="wrap pie-in">
-    <a class="marca" href="#inicio" aria-label="Barbería Alemán, volver al inicio">
-      <span class="sello" aria-hidden="true">A</span>
-      <span class="marca-t"><b>ALEMÁN</b><small>BARBERÍA</small></span>
-    </a>
     <nav aria-label="Pie">
-      <a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#taller">Galería</a><a href="#resenas">Reseñas</a><a href="#contacto">Contacto</a>
+      <a href="#agenda">Agenda tu cita</a><a href="https://www.instagram.com/alemanbarberia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/brandon.aleman.5" target="_blank" rel="noopener">Facebook</a>
     </nav>
-    <p class="copy">© Barbería Alemán · Versión de muestra diseñada por <a href="https://cybervision.com.mx" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">CyberVision</a></p>
+    <p class="copy">© 2026 Barbería Alemán · Versión de muestra diseñada por <a href="https://cybervision.com.mx" target="_blank" rel="noopener">CyberVision</a></p>
   </div>
 </footer>
 
 <a class="wa-f" href="https://wa.me/525573348329?text=%F0%9F%92%88%20%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20Barber%C3%ADa%20Alem%C3%A1n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp (solo dudas)">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.5 6.5 2.1 12 2.1c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2.1-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.7 14.7 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
 </a>
 
 <div class="barra-m">
-  <a class="btn" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener">Reservar cita</a>
-  <a class="btn wa" href="https://wa.me/525573348329?text=%F0%9F%92%88%20%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20Barber%C3%ADa%20Alem%C3%A1n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp (solo dudas)">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.5 6.5 2.1 12 2.1c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2.1-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.7 14.7 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg>
+  <a class="pill oro" href="https://booking.setmore.com/scheduleappointment/d522272c-90d6-4eec-b766-38db0a0a7bb6" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Agenda tu cita</a>
+  <a class="pill wa" href="https://wa.me/525573348329?text=%F0%9F%92%88%20%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20Barber%C3%ADa%20Alem%C3%A1n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp (solo dudas)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
   </a>
 </div>
 
@@ -534,7 +510,6 @@ if ("IntersectionObserver" in window) {
     if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
   }), {rootMargin:"0px 0px -4% 0px", threshold:0});
   rv.forEach(el => io.observe(el));
-  /* respaldo: si el navegador no avisó (saltos largos de scroll), revela lo que ya pasó o está a la vista */
   const revisar = () => rv.forEach(el => {
     if (!el.classList.contains("in") && el.getBoundingClientRect().top < window.innerHeight * 1.05) el.classList.add("in");
   });
@@ -553,15 +528,19 @@ if ("IntersectionObserver" in window) {
   const abierto = h >= ab && h < ci;
   const el = $("#estado");
   el.classList.add(abierto ? "on" : "off");
-  el.querySelector("span").textContent = abierto ? "Abierto ahora · cierra a las " + ci + ":00" : "Cerrado ahora";
+  const hr = n => (n % 12 || 12) + ":00 " + (n >= 12 ? "PM" : "AM");
+  el.querySelector("span").textContent = abierto ? "Abierto ahora · cierra a las " + hr(ci) : "Cerrado ahora";
   const hoy = document.querySelector('#horas li[data-d="' + dia + '"]');
   if (hoy) hoy.classList.add("hoy");
 })();
 
-/* galería ampliada */
+/* carrusel + galería ampliada */
 (function(){
-  const lb = $("#lb"), img = $("#lb-img");
-  const fotos = [...document.querySelectorAll("#galeria button img")];
+  const pista = $("#pista"), lb = $("#lb"), img = $("#lb-img");
+  const paso = () => Math.max(pista.clientWidth * 0.8, 260);
+  $("#car-a").addEventListener("click", () => pista.scrollBy({left:-paso(), behavior:"smooth"}));
+  $("#car-s").addEventListener("click", () => pista.scrollBy({left:paso(), behavior:"smooth"}));
+  const fotos = [...pista.querySelectorAll("img")];
   let i = 0;
   const mostrar = n => { i = (n + fotos.length) % fotos.length; img.src = fotos[i].src; img.alt = fotos[i].alt; };
   fotos.forEach((f, n) => f.parentElement.addEventListener("click", () => { mostrar(n); lb.showModal(); }));
